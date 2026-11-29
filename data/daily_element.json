@@ -1,100 +1,100 @@
 {
-  "date": "2026-11-28",
-  "element": "Phosphorus",
-  "atomicNumber": 15,
-  "symbol": "P",
+  "date": "2026-11-29",
+  "element": "Iron",
+  "atomicNumber": 26,
+  "symbol": "Fe",
   "quiz": [
     {
-      "question": "When was Phosphorus first discovered?",
+      "question": "What is the crustal abundance of Iron?",
       "options": [
         {
-          "text": "1669",
-          "element": "Phosphorus"
+          "text": "102 mg/kg",
+          "element": "Chromium"
         },
         {
-          "text": "1945",
-          "element": "Americium"
+          "text": "56,300 mg/kg",
+          "element": "Iron"
         },
         {
-          "text": "1844",
-          "element": "Ruthenium"
+          "text": "22 mg/kg",
+          "element": "Scandium"
         },
         {
-          "text": "1863",
-          "element": "Indium"
+          "text": "5,650 mg/kg",
+          "element": "Titanium"
         }
       ],
-      "correct": "1669",
-      "type": "discovery_year"
+      "correct": "56,300 mg/kg",
+      "type": "abundance_crust"
     },
     {
-      "question": "Which countries are the top producers of Phosphorus?",
+      "question": "What is the geochemical class of Iron?",
       "options": [
         {
-          "text": "1) China  2) Mexico  3) Morocco",
-          "element": "Phosphorus"
+          "text": "first series transition metal",
+          "element": "Scandium"
         },
         {
-          "text": "1) China  2) India  3) USA",
-          "element": "Chlorine"
+          "text": "major",
+          "element": "Iron"
         },
         {
-          "text": "1) South Africa  2) Russia  3) Zimbabwe",
+          "text": "noble metal",
           "element": "Ruthenium"
         },
         {
-          "text": "1) China  2) Republic of Korea  3) Japan",
-          "element": "Indium"
+          "text": "rare earth & related",
+          "element": "Praseodymium"
         }
       ],
-      "correct": "1) China  2) Mexico  3) Morocco",
-      "type": "top_3_producers"
+      "correct": "major",
+      "type": "geochemical_class"
     },
     {
-      "question": "Who discovered Phosphorus?",
+      "question": "What is the approximate price of Iron per kilogram?",
       "options": [
         {
-          "text": "Karl Klaus",
-          "element": "Ruthenium"
+          "text": "$3,460/kg",
+          "element": "Scandium"
         },
         {
-          "text": "G.T.Seaborg, R.A.James, L.O.Morgan, A.Ghiorso",
-          "element": "Americium"
+          "text": "$11.1/kg",
+          "element": "Titanium"
         },
         {
-          "text": "Hennig Brand",
-          "element": "Phosphorus"
+          "text": "$9.4/kg",
+          "element": "Chromium"
         },
         {
-          "text": "Ferdinand Reich, T. Richter",
-          "element": "Indium"
+          "text": "$0.424/kg",
+          "element": "Iron"
         }
       ],
-      "correct": "Hennig Brand",
-      "type": "discoverers"
-    },
-    {
-      "question": "What is the approximate price of Phosphorus per kilogram?",
-      "options": [
-        {
-          "text": "$728,000/kg",
-          "element": "Americium"
-        },
-        {
-          "text": "$167/kg",
-          "element": "Indium"
-        },
-        {
-          "text": "$10,400/kg",
-          "element": "Ruthenium"
-        },
-        {
-          "text": "$2.69/kg",
-          "element": "Phosphorus"
-        }
-      ],
-      "correct": "$2.69/kg",
+      "correct": "$0.424/kg",
       "type": "price_per_kg"
+    },
+    {
+      "question": "Who discovered Iron?",
+      "options": [
+        {
+          "text": "Heavy Ion Research Laboratory (HIRL)",
+          "element": "Darmstadtium"
+        },
+        {
+          "text": "Lars Nilson",
+          "element": "Scandium"
+        },
+        {
+          "text": "A. Ghiorso, et al",
+          "element": "Rutherfordium"
+        },
+        {
+          "text": "Known to the ancients.",
+          "element": "Iron"
+        }
+      ],
+      "correct": "Known to the ancients.",
+      "type": "discoverers"
     }
   ]
 }

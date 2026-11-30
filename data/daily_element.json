@@ -1,100 +1,100 @@
 {
-  "date": "2026-11-29",
-  "element": "Iron",
-  "atomicNumber": 26,
-  "symbol": "Fe",
+  "date": "2026-11-30",
+  "element": "Germanium",
+  "atomicNumber": 32,
+  "symbol": "Ge",
   "quiz": [
     {
-      "question": "What is the crustal abundance of Iron?",
+      "question": "Which countries are the top producers of Germanium?",
       "options": [
         {
-          "text": "102 mg/kg",
-          "element": "Chromium"
+          "text": "1) China  2) Republic of Korea  3) Japan",
+          "element": "Indium"
         },
         {
-          "text": "56,300 mg/kg",
-          "element": "Iron"
+          "text": "1) China  2) Russia  3) Malaysia",
+          "element": "Thulium"
         },
         {
-          "text": "22 mg/kg",
-          "element": "Scandium"
+          "text": "1) Canada  2) Russia  3) Belarus",
+          "element": "Potassium"
         },
         {
-          "text": "5,650 mg/kg",
-          "element": "Titanium"
+          "text": "1) China  2) Russia  3) Germany (likely)",
+          "element": "Germanium"
         }
       ],
-      "correct": "56,300 mg/kg",
-      "type": "abundance_crust"
+      "correct": "1) China  2) Russia  3) Germany (likely)",
+      "type": "top_3_producers"
     },
     {
-      "question": "What is the geochemical class of Iron?",
+      "question": "What is the approximate price of Germanium per kilogram?",
       "options": [
         {
-          "text": "first series transition metal",
-          "element": "Scandium"
+          "text": "$167/kg",
+          "element": "Indium"
         },
         {
-          "text": "major",
-          "element": "Iron"
+          "text": "$3,000/kg",
+          "element": "Thulium"
         },
         {
-          "text": "noble metal",
-          "element": "Ruthenium"
+          "text": "$0.154/kg",
+          "element": "Oxygen"
         },
         {
-          "text": "rare earth & related",
-          "element": "Praseodymium"
+          "text": "$914/kg",
+          "element": "Germanium"
         }
       ],
-      "correct": "major",
-      "type": "geochemical_class"
-    },
-    {
-      "question": "What is the approximate price of Iron per kilogram?",
-      "options": [
-        {
-          "text": "$3,460/kg",
-          "element": "Scandium"
-        },
-        {
-          "text": "$11.1/kg",
-          "element": "Titanium"
-        },
-        {
-          "text": "$9.4/kg",
-          "element": "Chromium"
-        },
-        {
-          "text": "$0.424/kg",
-          "element": "Iron"
-        }
-      ],
-      "correct": "$0.424/kg",
+      "correct": "$914/kg",
       "type": "price_per_kg"
     },
     {
-      "question": "Who discovered Iron?",
+      "question": "What is the crustal abundance of Germanium?",
       "options": [
         {
-          "text": "Heavy Ion Research Laboratory (HIRL)",
-          "element": "Darmstadtium"
+          "text": "0.52 mg/kg",
+          "element": "Thulium"
         },
         {
-          "text": "Lars Nilson",
-          "element": "Scandium"
+          "text": "1.5 mg/kg",
+          "element": "Germanium"
         },
         {
-          "text": "A. Ghiorso, et al",
-          "element": "Rutherfordium"
+          "text": "0.25 mg/kg",
+          "element": "Indium"
         },
         {
-          "text": "Known to the ancients.",
-          "element": "Iron"
+          "text": "461,000 mg/kg",
+          "element": "Oxygen"
         }
       ],
-      "correct": "Known to the ancients.",
-      "type": "discoverers"
+      "correct": "1.5 mg/kg",
+      "type": "abundance_crust"
+    },
+    {
+      "question": "When was Germanium first discovered?",
+      "options": [
+        {
+          "text": "1774",
+          "element": "Oxygen"
+        },
+        {
+          "text": "1863",
+          "element": "Indium"
+        },
+        {
+          "text": "1879",
+          "element": "Thulium"
+        },
+        {
+          "text": "1886",
+          "element": "Germanium"
+        }
+      ],
+      "correct": "1886",
+      "type": "discovery_year"
     }
   ]
 }

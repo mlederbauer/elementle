@@ -1,100 +1,77 @@
 {
-  "date": "2026-11-30",
-  "element": "Germanium",
-  "atomicNumber": 32,
-  "symbol": "Ge",
+  "date": "2026-12-01",
+  "element": "Moscovium",
+  "atomicNumber": 115,
+  "symbol": "Mc",
   "quiz": [
     {
-      "question": "Which countries are the top producers of Germanium?",
+      "question": "Who discovered Moscovium?",
       "options": [
         {
-          "text": "1) China  2) Republic of Korea  3) Japan",
+          "text": "Ferdinand Reich, T. Richter",
           "element": "Indium"
         },
         {
-          "text": "1) China  2) Russia  3) Malaysia",
-          "element": "Thulium"
+          "text": "William Gregor",
+          "element": "Titanium"
         },
         {
-          "text": "1) Canada  2) Russia  3) Belarus",
-          "element": "Potassium"
+          "text": "Known to the ancients.",
+          "element": "Lead"
         },
         {
-          "text": "1) China  2) Russia  3) Germany (likely)",
-          "element": "Germanium"
+          "text": "Joint Institute for Nuclear Research",
+          "element": "Moscovium"
         }
       ],
-      "correct": "1) China  2) Russia  3) Germany (likely)",
-      "type": "top_3_producers"
+      "correct": "Joint Institute for Nuclear Research",
+      "type": "discoverers"
     },
     {
-      "question": "What is the approximate price of Germanium per kilogram?",
+      "question": "When was Moscovium first discovered?",
       "options": [
         {
-          "text": "$167/kg",
-          "element": "Indium"
+          "text": "1791",
+          "element": "Titanium"
         },
         {
-          "text": "$3,000/kg",
-          "element": "Thulium"
+          "text": "1945",
+          "element": "Promethium"
         },
         {
-          "text": "$0.154/kg",
-          "element": "Oxygen"
-        },
-        {
-          "text": "$914/kg",
-          "element": "Germanium"
-        }
-      ],
-      "correct": "$914/kg",
-      "type": "price_per_kg"
-    },
-    {
-      "question": "What is the crustal abundance of Germanium?",
-      "options": [
-        {
-          "text": "0.52 mg/kg",
-          "element": "Thulium"
-        },
-        {
-          "text": "1.5 mg/kg",
-          "element": "Germanium"
-        },
-        {
-          "text": "0.25 mg/kg",
-          "element": "Indium"
-        },
-        {
-          "text": "461,000 mg/kg",
-          "element": "Oxygen"
-        }
-      ],
-      "correct": "1.5 mg/kg",
-      "type": "abundance_crust"
-    },
-    {
-      "question": "When was Germanium first discovered?",
-      "options": [
-        {
-          "text": "1774",
-          "element": "Oxygen"
+          "text": "2003",
+          "element": "Moscovium"
         },
         {
           "text": "1863",
           "element": "Indium"
-        },
-        {
-          "text": "1879",
-          "element": "Thulium"
-        },
-        {
-          "text": "1886",
-          "element": "Germanium"
         }
       ],
-      "correct": "1886",
+      "correct": "2003",
       "type": "discovery_year"
+    },
+    {
+      "question": "What is the density of Moscovium?",
+      "options": [
+        {
+          "text": "11.3 g/cm\u00b3",
+          "element": "Lead"
+        },
+        {
+          "text": "13.5 g/cm\u00b3",
+          "element": "Moscovium"
+        },
+        {
+          "text": "7.31 g/cm\u00b3",
+          "element": "Indium"
+        },
+        {
+          "text": "4.51 g/cm\u00b3",
+          "element": "Titanium"
+        }
+      ],
+      "correct": "13.5 g/cm\u00b3",
+      "type": "density"
     }
   ]
 }

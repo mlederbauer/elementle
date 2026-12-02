@@ -1,76 +1,76 @@
 {
-  "date": "2026-12-01",
-  "element": "Moscovium",
-  "atomicNumber": 115,
-  "symbol": "Mc",
+  "date": "2026-12-02",
+  "element": "Flerovium",
+  "atomicNumber": 114,
+  "symbol": "Fl",
   "quiz": [
     {
-      "question": "Who discovered Moscovium?",
+      "question": "When was Flerovium first discovered?",
       "options": [
         {
-          "text": "Ferdinand Reich, T. Richter",
-          "element": "Indium"
+          "text": "1801",
+          "element": "Niobium"
         },
         {
-          "text": "William Gregor",
-          "element": "Titanium"
+          "text": "1803",
+          "element": "Palladium"
         },
         {
-          "text": "Known to the ancients.",
-          "element": "Lead"
+          "text": "1998",
+          "element": "Flerovium"
+        },
+        {
+          "text": "1950",
+          "element": "Californium"
+        }
+      ],
+      "correct": "1998",
+      "type": "discovery_year"
+    },
+    {
+      "question": "Who discovered Flerovium?",
+      "options": [
+        {
+          "text": "G.T.Seaborg, S.G.Tompson, A.Ghiorso, K.Street Jr.",
+          "element": "Californium"
+        },
+        {
+          "text": "William Wollaston",
+          "element": "Palladium"
         },
         {
           "text": "Joint Institute for Nuclear Research",
-          "element": "Moscovium"
+          "element": "Flerovium"
+        },
+        {
+          "text": "Charles Hatchet",
+          "element": "Niobium"
         }
       ],
       "correct": "Joint Institute for Nuclear Research",
       "type": "discoverers"
     },
     {
-      "question": "When was Moscovium first discovered?",
+      "question": "What is the density of Flerovium?",
       "options": [
         {
-          "text": "1791",
-          "element": "Titanium"
+          "text": "15.1 g/cm\u00b3",
+          "element": "Californium"
         },
         {
-          "text": "1945",
-          "element": "Promethium"
+          "text": "8.57 g/cm\u00b3",
+          "element": "Niobium"
         },
         {
-          "text": "2003",
-          "element": "Moscovium"
+          "text": "9.93 g/cm\u00b3",
+          "element": "Flerovium"
         },
         {
-          "text": "1863",
-          "element": "Indium"
+          "text": "12 g/cm\u00b3",
+          "element": "Palladium"
         }
       ],
-      "correct": "2003",
-      "type": "discovery_year"
-    },
-    {
-      "question": "What is the density of Moscovium?",
-      "options": [
-        {
-          "text": "11.3 g/cm\u00b3",
-          "element": "Lead"
-        },
-        {
-          "text": "13.5 g/cm\u00b3",
-          "element": "Moscovium"
-        },
-        {
-          "text": "7.31 g/cm\u00b3",
-          "element": "Indium"
-        },
-        {
-          "text": "4.51 g/cm\u00b3",
-          "element": "Titanium"
-        }
-      ],
-      "correct": "13.5 g/cm\u00b3",
+      "correct": "9.93 g/cm\u00b3",
       "type": "density"
     }
   ]

@@ -1,77 +1,100 @@
 {
-  "date": "2026-12-02",
-  "element": "Flerovium",
-  "atomicNumber": 114,
-  "symbol": "Fl",
+  "date": "2026-12-04",
+  "element": "Xenon",
+  "atomicNumber": 54,
+  "symbol": "Xe",
   "quiz": [
     {
-      "question": "When was Flerovium first discovered?",
+      "question": "What is the approximate price of Xenon per kilogram?",
       "options": [
         {
-          "text": "1801",
-          "element": "Niobium"
+          "text": "$728,000/kg",
+          "element": "Americium"
         },
         {
-          "text": "1803",
+          "text": "$49,500/kg",
           "element": "Palladium"
+        },
+        {
+          "text": "$31/kg",
+          "element": "Yttrium"
+        },
+        {
+          "text": "$1,800/kg",
+          "element": "Xenon"
+        }
+      ],
+      "correct": "$1,800/kg",
+      "type": "price_per_kg"
+    },
+    {
+      "question": "What is the crustal abundance of Xenon?",
+      "options": [
+        {
+          "text": "0.25 mg/kg",
+          "element": "Indium"
+        },
+        {
+          "text": "33 mg/kg",
+          "element": "Yttrium"
+        },
+        {
+          "text": "0.015 mg/kg",
+          "element": "Palladium"
+        },
+        {
+          "text": "0.00003 mg/kg",
+          "element": "Xenon"
+        }
+      ],
+      "correct": "0.00003 mg/kg",
+      "type": "abundance_crust"
+    },
+    {
+      "question": "What is the geochemical class of Xenon?",
+      "options": [
+        {
+          "text": "major",
+          "element": "Iron"
+        },
+        {
+          "text": "rare earth & related",
+          "element": "Yttrium"
+        },
+        {
+          "text": "volatile",
+          "element": "Xenon"
+        },
+        {
+          "text": "noble metal",
+          "element": "Palladium"
+        }
+      ],
+      "correct": "volatile",
+      "type": "geochemical_class"
+    },
+    {
+      "question": "When was Xenon first discovered?",
+      "options": [
+        {
+          "text": "1789",
+          "element": "Yttrium"
         },
         {
           "text": "1998",
           "element": "Flerovium"
         },
         {
-          "text": "1950",
-          "element": "Californium"
+          "text": "1969",
+          "element": "Rutherfordium"
+        },
+        {
+          "text": "1898",
+          "element": "Xenon"
         }
       ],
-      "correct": "1998",
+      "correct": "1898",
       "type": "discovery_year"
-    },
-    {
-      "question": "Who discovered Flerovium?",
-      "options": [
-        {
-          "text": "G.T.Seaborg, S.G.Tompson, A.Ghiorso, K.Street Jr.",
-          "element": "Californium"
-        },
-        {
-          "text": "William Wollaston",
-          "element": "Palladium"
-        },
-        {
-          "text": "Joint Institute for Nuclear Research",
-          "element": "Flerovium"
-        },
-        {
-          "text": "Charles Hatchet",
-          "element": "Niobium"
-        }
-      ],
-      "correct": "Joint Institute for Nuclear Research",
-      "type": "discoverers"
-    },
-    {
-      "question": "What is the density of Flerovium?",
-      "options": [
-        {
-          "text": "15.1 g/cm\u00b3",
-          "element": "Californium"
-        },
-        {
-          "text": "8.57 g/cm\u00b3",
-          "element": "Niobium"
-        },
-        {
-          "text": "9.93 g/cm\u00b3",
-          "element": "Flerovium"
-        },
-        {
-          "text": "12 g/cm\u00b3",
-          "element": "Palladium"
-        }
-      ],
-      "correct": "9.93 g/cm\u00b3",
-      "type": "density"
     }
   ]
 }

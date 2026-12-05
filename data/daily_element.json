@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-04",
-  "element": "Xenon",
-  "atomicNumber": 54,
-  "symbol": "Xe",
+  "date": "2026-12-05",
+  "element": "Palladium",
+  "atomicNumber": 46,
+  "symbol": "Pd",
   "quiz": [
     {
-      "question": "What is the approximate price of Xenon per kilogram?",
+      "question": "What is the geochemical class of Palladium?",
       "options": [
         {
-          "text": "$728,000/kg",
-          "element": "Americium"
-        },
-        {
-          "text": "$49,500/kg",
-          "element": "Palladium"
-        },
-        {
-          "text": "$31/kg",
-          "element": "Yttrium"
-        },
-        {
-          "text": "$1,800/kg",
-          "element": "Xenon"
-        }
-      ],
-      "correct": "$1,800/kg",
-      "type": "price_per_kg"
-    },
-    {
-      "question": "What is the crustal abundance of Xenon?",
-      "options": [
-        {
-          "text": "0.25 mg/kg",
-          "element": "Indium"
-        },
-        {
-          "text": "33 mg/kg",
-          "element": "Yttrium"
-        },
-        {
-          "text": "0.015 mg/kg",
-          "element": "Palladium"
-        },
-        {
-          "text": "0.00003 mg/kg",
-          "element": "Xenon"
-        }
-      ],
-      "correct": "0.00003 mg/kg",
-      "type": "abundance_crust"
-    },
-    {
-      "question": "What is the geochemical class of Xenon?",
-      "options": [
-        {
-          "text": "major",
-          "element": "Iron"
-        },
-        {
-          "text": "rare earth & related",
-          "element": "Yttrium"
+          "text": "first series transition metal",
+          "element": "Copper"
         },
         {
           "text": "volatile",
           "element": "Xenon"
         },
         {
+          "text": "major",
+          "element": "Oxygen"
+        },
+        {
           "text": "noble metal",
           "element": "Palladium"
         }
       ],
-      "correct": "volatile",
+      "correct": "noble metal",
       "type": "geochemical_class"
     },
     {
-      "question": "When was Xenon first discovered?",
+      "question": "What is the crustal abundance of Palladium?",
       "options": [
         {
-          "text": "1789",
-          "element": "Yttrium"
+          "text": "2.3 mg/kg",
+          "element": "Tin"
         },
         {
-          "text": "1998",
-          "element": "Flerovium"
+          "text": "282,000 mg/kg",
+          "element": "Silicon"
         },
         {
-          "text": "1969",
-          "element": "Rutherfordium"
+          "text": "461,000 mg/kg",
+          "element": "Oxygen"
         },
         {
-          "text": "1898",
-          "element": "Xenon"
+          "text": "0.015 mg/kg",
+          "element": "Palladium"
         }
       ],
-      "correct": "1898",
-      "type": "discovery_year"
+      "correct": "0.015 mg/kg",
+      "type": "abundance_crust"
+    },
+    {
+      "question": "Who discovered Palladium?",
+      "options": [
+        {
+          "text": "J\u00f6ns Berzelius",
+          "element": "Silicon"
+        },
+        {
+          "text": "G.T.Seaborg, S.G.Tompson, A.Ghiorso",
+          "element": "Berkelium"
+        },
+        {
+          "text": "William Wollaston",
+          "element": "Palladium"
+        },
+        {
+          "text": "Joseph Priestly, Carl Wilhelm Scheele",
+          "element": "Oxygen"
+        }
+      ],
+      "correct": "William Wollaston",
+      "type": "discoverers"
+    },
+    {
+      "question": "What is the approximate price of Palladium per kilogram?",
+      "options": [
+        {
+          "text": "$1.7/kg",
+          "element": "Silicon"
+        },
+        {
+          "text": "$49,500/kg",
+          "element": "Palladium"
+        },
+        {
+          "text": "$185,000,000,000/kg",
+          "element": "Berkelium"
+        },
+        {
+          "text": "$0.154/kg",
+          "element": "Oxygen"
+        }
+      ],
+      "correct": "$49,500/kg",
+      "type": "price_per_kg"
     }
   ]
 }

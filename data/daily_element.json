@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-05",
-  "element": "Palladium",
-  "atomicNumber": 46,
-  "symbol": "Pd",
+  "date": "2026-12-06",
+  "element": "Rhodium",
+  "atomicNumber": 45,
+  "symbol": "Rh",
   "quiz": [
     {
-      "question": "What is the geochemical class of Palladium?",
+      "question": "Which countries are the top producers of Rhodium?",
       "options": [
         {
-          "text": "first series transition metal",
-          "element": "Copper"
+          "text": "1) South Africa  2) Russia  3) Zimbabwe",
+          "element": "Rhodium"
         },
         {
-          "text": "volatile",
-          "element": "Xenon"
+          "text": "1) Canada  2) Australia  3) South Africa",
+          "element": "Titanium"
         },
         {
-          "text": "major",
-          "element": "Oxygen"
+          "text": "1) China  2) Russia  3) Malaysia",
+          "element": "Neodymium"
         },
         {
-          "text": "noble metal",
-          "element": "Palladium"
+          "text": "1) USA  2) China  3) Mozambique",
+          "element": "Beryllium"
         }
       ],
-      "correct": "noble metal",
-      "type": "geochemical_class"
+      "correct": "1) South Africa  2) Russia  3) Zimbabwe",
+      "type": "top_3_producers"
     },
     {
-      "question": "What is the crustal abundance of Palladium?",
+      "question": "What is the approximate price of Rhodium per kilogram?",
       "options": [
         {
-          "text": "2.3 mg/kg",
-          "element": "Tin"
+          "text": "$857/kg",
+          "element": "Beryllium"
         },
         {
-          "text": "282,000 mg/kg",
-          "element": "Silicon"
-        },
-        {
-          "text": "461,000 mg/kg",
-          "element": "Oxygen"
-        },
-        {
-          "text": "0.015 mg/kg",
-          "element": "Palladium"
-        }
-      ],
-      "correct": "0.015 mg/kg",
-      "type": "abundance_crust"
-    },
-    {
-      "question": "Who discovered Palladium?",
-      "options": [
-        {
-          "text": "J\u00f6ns Berzelius",
-          "element": "Silicon"
-        },
-        {
-          "text": "G.T.Seaborg, S.G.Tompson, A.Ghiorso",
-          "element": "Berkelium"
-        },
-        {
-          "text": "William Wollaston",
-          "element": "Palladium"
-        },
-        {
-          "text": "Joseph Priestly, Carl Wilhelm Scheele",
-          "element": "Oxygen"
-        }
-      ],
-      "correct": "William Wollaston",
-      "type": "discoverers"
-    },
-    {
-      "question": "What is the approximate price of Palladium per kilogram?",
-      "options": [
-        {
-          "text": "$1.7/kg",
-          "element": "Silicon"
-        },
-        {
-          "text": "$49,500/kg",
-          "element": "Palladium"
+          "text": "$147,000/kg",
+          "element": "Rhodium"
         },
         {
           "text": "$185,000,000,000/kg",
           "element": "Berkelium"
         },
         {
-          "text": "$0.154/kg",
-          "element": "Oxygen"
+          "text": "$11.1/kg",
+          "element": "Titanium"
         }
       ],
-      "correct": "$49,500/kg",
+      "correct": "$147,000/kg",
       "type": "price_per_kg"
+    },
+    {
+      "question": "What is the crustal abundance of Rhodium?",
+      "options": [
+        {
+          "text": "41.5 mg/kg",
+          "element": "Neodymium"
+        },
+        {
+          "text": "2.8 mg/kg",
+          "element": "Beryllium"
+        },
+        {
+          "text": "0.001 mg/kg",
+          "element": "Rhodium"
+        },
+        {
+          "text": "5,650 mg/kg",
+          "element": "Titanium"
+        }
+      ],
+      "correct": "0.001 mg/kg",
+      "type": "abundance_crust"
+    },
+    {
+      "question": "When was Rhodium first discovered?",
+      "options": [
+        {
+          "text": "1949",
+          "element": "Berkelium"
+        },
+        {
+          "text": "1803",
+          "element": "Rhodium"
+        },
+        {
+          "text": "1791",
+          "element": "Titanium"
+        },
+        {
+          "text": "1798",
+          "element": "Beryllium"
+        }
+      ],
+      "correct": "1803",
+      "type": "discovery_year"
     }
   ]
 }

@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-06",
-  "element": "Rhodium",
-  "atomicNumber": 45,
-  "symbol": "Rh",
+  "date": "2026-12-07",
+  "element": "Phosphorus",
+  "atomicNumber": 15,
+  "symbol": "P",
   "quiz": [
     {
-      "question": "Which countries are the top producers of Rhodium?",
+      "question": "When was Phosphorus first discovered?",
       "options": [
         {
-          "text": "1) South Africa  2) Russia  3) Zimbabwe",
-          "element": "Rhodium"
+          "text": "1669",
+          "element": "Phosphorus"
         },
         {
-          "text": "1) Canada  2) Australia  3) South Africa",
-          "element": "Titanium"
+          "text": "1808",
+          "element": "Boron"
         },
         {
-          "text": "1) China  2) Russia  3) Malaysia",
-          "element": "Neodymium"
+          "text": "1898",
+          "element": "Radon"
         },
         {
-          "text": "1) USA  2) China  3) Mozambique",
-          "element": "Beryllium"
+          "text": "1807",
+          "element": "Sodium"
         }
       ],
-      "correct": "1) South Africa  2) Russia  3) Zimbabwe",
+      "correct": "1669",
+      "type": "discovery_year"
+    },
+    {
+      "question": "Which countries are the top producers of Phosphorus?",
+      "options": [
+        {
+          "text": "1) China  2) India  3) USA",
+          "element": "Sodium"
+        },
+        {
+          "text": "1) Brazil  2) Canada",
+          "element": "Niobium"
+        },
+        {
+          "text": "1) China  2) Mexico  3) Morocco",
+          "element": "Phosphorus"
+        },
+        {
+          "text": "1) Turkey  2) USA  3) Chile",
+          "element": "Boron"
+        }
+      ],
+      "correct": "1) China  2) Mexico  3) Morocco",
       "type": "top_3_producers"
     },
     {
-      "question": "What is the approximate price of Rhodium per kilogram?",
+      "question": "What is the crustal abundance of Phosphorus?",
       "options": [
         {
-          "text": "$857/kg",
-          "element": "Beryllium"
+          "text": "10 mg/kg",
+          "element": "Boron"
         },
         {
-          "text": "$147,000/kg",
-          "element": "Rhodium"
+          "text": "23,600 mg/kg",
+          "element": "Sodium"
         },
         {
-          "text": "$185,000,000,000/kg",
-          "element": "Berkelium"
+          "text": "0.0000000000004 mg/kg",
+          "element": "Radon"
         },
         {
-          "text": "$11.1/kg",
-          "element": "Titanium"
+          "text": "1,050 mg/kg",
+          "element": "Phosphorus"
         }
       ],
-      "correct": "$147,000/kg",
-      "type": "price_per_kg"
-    },
-    {
-      "question": "What is the crustal abundance of Rhodium?",
-      "options": [
-        {
-          "text": "41.5 mg/kg",
-          "element": "Neodymium"
-        },
-        {
-          "text": "2.8 mg/kg",
-          "element": "Beryllium"
-        },
-        {
-          "text": "0.001 mg/kg",
-          "element": "Rhodium"
-        },
-        {
-          "text": "5,650 mg/kg",
-          "element": "Titanium"
-        }
-      ],
-      "correct": "0.001 mg/kg",
+      "correct": "1,050 mg/kg",
       "type": "abundance_crust"
     },
     {
-      "question": "When was Rhodium first discovered?",
+      "question": "What is the approximate price of Phosphorus per kilogram?",
       "options": [
         {
-          "text": "1949",
-          "element": "Berkelium"
+          "text": "$3.68/kg",
+          "element": "Boron"
         },
         {
-          "text": "1803",
-          "element": "Rhodium"
+          "text": "$61.4/kg",
+          "element": "Niobium"
         },
         {
-          "text": "1791",
-          "element": "Titanium"
+          "text": "$2.57/kg",
+          "element": "Sodium"
         },
         {
-          "text": "1798",
-          "element": "Beryllium"
+          "text": "$2.69/kg",
+          "element": "Phosphorus"
         }
       ],
-      "correct": "1803",
-      "type": "discovery_year"
+      "correct": "$2.69/kg",
+      "type": "price_per_kg"
     }
   ]
 }

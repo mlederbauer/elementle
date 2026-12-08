@@ -5,9 +5,23 @@
 })(typeof window !== 'undefined' ? window : null, function () {
     const STATS_KEY = 'elementle-stats';
     const BONUS_ROUNDS = ['bonus1', 'bonus2', 'bonus3'];
+    const DAY_MS = 86_400_000;
 
     function nonNegativeInteger(value) {
         return Number.isInteger(value) && value >= 0 ? value : 0;
+    }
+
+    function normalizeDate(value) {
+        if (typeof value !== 'string') return '';
+        const displayDate = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(value);
+        const iso = displayDate ? `${displayDate[3]}-${displayDate[2]}-${displayDate[1]}` : value;
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return '';
+        const date = new Date(iso);
+        return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === iso ? iso : '';
+    }
+
+    function daysBetween(earlierDate, laterDate) {
+        return (Date.parse(laterDate) - Date.parse(earlierDate)) / DAY_MS;
     }
 
     function defaultStats() {
@@ -16,6 +30,7 @@
             won: 0,
             currentStreak: 0,
             maxStreak: 0,
+            lastPlayedDate: '',
             distribution: [0, 0, 0, 0, 0, 0],
             bonuses: {
                 bonus1: { correct: 0, completed: 0, total: 0 },
@@ -40,6 +55,7 @@
             won: nonNegativeInteger(source.won),
             currentStreak: nonNegativeInteger(source.currentStreak),
             maxStreak: nonNegativeInteger(source.maxStreak),
+            lastPlayedDate: normalizeDate(source.lastPlayedDate),
             distribution: defaults.distribution.map((_, index) => nonNegativeInteger(source.distribution?.[index])),
             bonuses: Object.fromEntries(BONUS_ROUNDS.map(round => [round, {
                 correct: nonNegativeInteger(bonuses[round]?.correct),
@@ -56,12 +72,36 @@
         };
     }
 
-    function load(storage) {
+    function readStored(storage, key) {
         try {
-            return normalizeStats(JSON.parse(storage?.getItem(STATS_KEY)));
+            return JSON.parse(storage?.getItem(key));
         } catch (e) {
-            return defaultStats();
+            return null;
         }
+    }
+
+    function readStats(storage) {
+        const stored = readStored(storage, STATS_KEY);
+        const stats = normalizeStats(stored);
+        if (stats.played && !Object.prototype.hasOwnProperty.call(stored, 'lastPlayedDate')) {
+            const daily = readStored(storage, 'elementle-daily-progress-v1');
+            const share = readStored(storage, 'elementle-share-progress');
+            const dailyDate = daily?.rounds?.main?.completed === true ? normalizeDate(daily.date) : '';
+            const shareDate = typeof share?.main?.won === 'boolean' ? normalizeDate(share.date) : '';
+            stats.lastPlayedDate = dailyDate >= shareDate ? dailyDate : shareDate;
+            const lastWon = dailyDate >= shareDate ? daily?.rounds?.main?.won : share?.main?.won;
+            // Legacy totals have no game dates. Only the last saved win can be verified.
+            stats.currentStreak = stats.currentStreak > 0 && stats.lastPlayedDate && lastWon === true ? 1 : 0;
+            save(storage, stats);
+        }
+        return stats;
+    }
+
+    function load(storage, now = new Date()) {
+        const stats = readStats(storage);
+        const gap = daysBetween(stats.lastPlayedDate, now.toISOString().slice(0, 10));
+        if (!Number.isFinite(gap) || gap < 0 || gap > 1) stats.currentStreak = 0;
+        return stats;
     }
 
     function save(storage, stats) {
@@ -73,12 +113,17 @@
         }
     }
 
-    function recordMain(storage, won, usedAttempts) {
-        const stats = load(storage);
+    function recordMain(storage, won, usedAttempts, date = new Date().toISOString().slice(0, 10)) {
+        const stats = readStats(storage);
+        const playedDate = normalizeDate(date);
+        if (!playedDate || playedDate <= stats.lastPlayedDate) return stats;
+
+        const consecutive = daysBetween(stats.lastPlayedDate, playedDate) === 1;
+        stats.lastPlayedDate = playedDate;
         stats.played++;
         if (won) {
             stats.won++;
-            stats.currentStreak++;
+            stats.currentStreak = consecutive ? stats.currentStreak + 1 : 1;
             stats.maxStreak = Math.max(stats.maxStreak, stats.currentStreak);
             const bucket = Math.min(Math.max(usedAttempts - 1, 0), stats.distribution.length - 1);
             stats.distribution[bucket]++;
@@ -90,9 +135,8 @@
     }
 
     function recordBonus(storage, date, round, correct, total = 1) {
-        if (!BONUS_ROUNDS.includes(round) || typeof date !== 'string' || !date) return load(storage);
-
         const stats = load(storage);
+        if (!BONUS_ROUNDS.includes(round) || typeof date !== 'string' || !date) return stats;
         if (stats.recordedBonusDays[date]?.[round]) return stats;
 
         if (!stats.recordedBonusDays[date]) stats.recordedBonusDays[date] = {};
@@ -104,8 +148,8 @@
         return stats;
     }
 
-    function getCurrentStreak(storage) {
-        return load(storage).currentStreak;
+    function getCurrentStreak(storage, now) {
+        return load(storage, now).currentStreak;
     }
 
     return { STATS_KEY, defaultStats, normalizeStats, load, save, recordMain, recordBonus, getCurrentStreak };

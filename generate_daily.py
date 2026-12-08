@@ -1,15 +1,10 @@
 #!/usr/bin/env python3
-"""Generate today's daily element and write to data/daily_element.json.
-
-Uses a seeded-random algorithm so the element is chosen pseudo-randomly
-(not sequentially) but deterministically for all users on the same day:
-  rng = Random(days_since_2024-01-01)
-  index = rng.randint(0, num_elements - 1)
-"""
+"""Generate today's daily element and write to data/daily_element.json."""
 import json
 import random
 from datetime import datetime, timezone
 
+from daily_selection import select_daily_element
 from trivia_format import (
     format_measurement,
     format_optional_numeric,
@@ -17,17 +12,12 @@ from trivia_format import (
     kelvin_to_celsius,
 )
 
-START_DATE = datetime(2024, 1, 1, tzinfo=timezone.utc).date()
-
 with open('data/elements_simple.json', 'r') as f:
     elements = json.load(f)
 
 today = datetime.now(timezone.utc).date()
-day_index = (today - START_DATE).days
-rng = random.Random(day_index)
-index = rng.randint(0, len(elements) - 1)
-
-element = elements[index]
+element = select_daily_element(elements, today)
+quiz_rng = random.Random(today.toordinal())
 
 daily = {
     "date": today.isoformat(),
@@ -44,7 +34,7 @@ try:
 
     # Other atomic numbers in random order, used to find wrong-answer elements
     other_nums = [i for i in range(1, 119) if i != element["AtomicNumber"]]
-    random.shuffle(other_nums)
+    quiz_rng.shuffle(other_nums)
 
     def make_question(attr, question, fmt_fn, valid_fn):
         """Build a 4-option question dict, or return None if not enough data."""
@@ -76,7 +66,7 @@ try:
         if len(options) < 4:
             return None
 
-        random.shuffle(options)
+        quiz_rng.shuffle(options)
         return {"question": question, "options": options, "correct": correct_str, "type": attr}
 
     def is_nonempty(v):
@@ -167,9 +157,9 @@ try:
         ),
     ]
 
-    random.shuffle(priority_templates)
-    random.shuffle(temperature_templates)
-    random.shuffle(numeric_templates)
+    quiz_rng.shuffle(priority_templates)
+    quiz_rng.shuffle(temperature_templates)
+    quiz_rng.shuffle(numeric_templates)
 
     quiz = []
 

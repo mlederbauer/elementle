@@ -50,6 +50,13 @@
         <p id="shareToast">Copied to clipboard!</p>
     </main>
 
+    <dialog id="defenceDialog" class="modal-box defence-dialog" aria-labelledby="defenceMessage">
+        <p id="defenceMessage">Good luck for your PhD defence - to one of the most avid elementle players</p>
+        <form method="dialog">
+            <button type="submit" autofocus>Close</button>
+        </form>
+    </dialog>
+
     <!-- Stats modal -->
     <div id="statsModal" class="modal-overlay" onclick="closeStatsOnOverlay(event)">
         <div class="modal-box">
@@ -69,10 +76,12 @@
         </div>
     </div>
 
+    <script src="js/daily_puzzle.js"></script>
     <script src="js/analytics.js"></script>
     <script src="js/game_progress.js"></script>
     <script src="js/stats.js"></script>
     <script src="js/share.js"></script>
+    <script src="js/defence_message.js"></script>
     <script src="js/script.js"></script>
 </body>
 </html>

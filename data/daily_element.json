@@ -1,100 +1,77 @@
 {
-  "date": "2026-12-07",
-  "element": "Phosphorus",
-  "atomicNumber": 15,
-  "symbol": "P",
+  "date": "2026-12-08",
+  "element": "Dubnium",
+  "atomicNumber": 105,
+  "symbol": "Db",
   "quiz": [
     {
-      "question": "When was Phosphorus first discovered?",
+      "question": "When was Dubnium first discovered?",
       "options": [
         {
-          "text": "1669",
-          "element": "Phosphorus"
+          "text": "1940",
+          "element": "Astatine"
         },
         {
-          "text": "1808",
-          "element": "Boron"
+          "text": "1949",
+          "element": "Berkelium"
         },
         {
-          "text": "1898",
-          "element": "Radon"
+          "text": "1970",
+          "element": "Dubnium"
         },
         {
-          "text": "1807",
-          "element": "Sodium"
+          "text": "1925",
+          "element": "Rhenium"
         }
       ],
-      "correct": "1669",
+      "correct": "1970",
       "type": "discovery_year"
     },
     {
-      "question": "Which countries are the top producers of Phosphorus?",
+      "question": "Who discovered Dubnium?",
       "options": [
         {
-          "text": "1) China  2) India  3) USA",
-          "element": "Sodium"
+          "text": "Walter Noddack, Ida Tacke, Otto Berg",
+          "element": "Rhenium"
         },
         {
-          "text": "1) Brazil  2) Canada",
-          "element": "Niobium"
+          "text": "G.T.Seaborg, S.G.Tompson, A.Ghiorso",
+          "element": "Berkelium"
         },
         {
-          "text": "1) China  2) Mexico  3) Morocco",
-          "element": "Phosphorus"
+          "text": "D.R.Corson, K.R.MacKenzie, E.Segr\u00e9",
+          "element": "Astatine"
         },
         {
-          "text": "1) Turkey  2) USA  3) Chile",
-          "element": "Boron"
+          "text": "A. Ghiorso, et al",
+          "element": "Dubnium"
         }
       ],
-      "correct": "1) China  2) Mexico  3) Morocco",
-      "type": "top_3_producers"
+      "correct": "A. Ghiorso, et al",
+      "type": "discoverers"
     },
     {
-      "question": "What is the crustal abundance of Phosphorus?",
+      "question": "What is the density of Dubnium?",
       "options": [
         {
-          "text": "10 mg/kg",
-          "element": "Boron"
+          "text": "14.8 g/cm\u00b3",
+          "element": "Berkelium"
         },
         {
-          "text": "23,600 mg/kg",
-          "element": "Sodium"
+          "text": "29.3 g/cm\u00b3",
+          "element": "Dubnium"
         },
         {
-          "text": "0.0000000000004 mg/kg",
-          "element": "Radon"
+          "text": "7 g/cm\u00b3",
+          "element": "Astatine"
         },
         {
-          "text": "1,050 mg/kg",
-          "element": "Phosphorus"
+          "text": "20.8 g/cm\u00b3",
+          "element": "Rhenium"
         }
       ],
-      "correct": "1,050 mg/kg",
-      "type": "abundance_crust"
-    },
-    {
-      "question": "What is the approximate price of Phosphorus per kilogram?",
-      "options": [
-        {
-          "text": "$3.68/kg",
-          "element": "Boron"
-        },
-        {
-          "text": "$61.4/kg",
-          "element": "Niobium"
-        },
-        {
-          "text": "$2.57/kg",
-          "element": "Sodium"
-        },
-        {
-          "text": "$2.69/kg",
-          "element": "Phosphorus"
-        }
-      ],
-      "correct": "$2.69/kg",
-      "type": "price_per_kg"
+      "correct": "29.3 g/cm\u00b3",
+      "type": "density"
     }
   ]
 }

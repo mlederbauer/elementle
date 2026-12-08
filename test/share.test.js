@@ -2,6 +2,8 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
+const stats = require('../js/stats.js');
+const share = require('../js/share.js');
 const {
     buildSecretRow,
     buildBonusProgressLines,
@@ -10,7 +12,7 @@ const {
     saveMainShareState,
     getMainShareState,
     getCurrentStreak
-} = require('../js/share.js');
+} = share;
 
 const dateStr = '31/08/2026';
 const history = [
@@ -43,6 +45,7 @@ function createShareWindow(overrides = {}) {
     const calls = { appended: 0, removed: 0, timeouts: [], prompts: [] };
     const window = {
         localStorage: storage,
+        ElementleStats: stats,
         navigator: {},
         isSecureContext: true,
         document: {
@@ -119,18 +122,22 @@ test('lost and empty games retain their score semantics', () => {
     assert.match(shareText({ history: [], won: true, secretRows: [] }), /Elementle 31\/08\/2026  0\/6/);
 });
 
-test('share text includes a current streak flame and safely defaults invalid values', () => {
-    assert.match(shareText({ streak: 4 }), /🔥 4/);
+test('share text shows the current streak and total games played', () => {
+    assert.match(shareText({ streak: 4, played: 20 }), /🔥 4-day streak · 🎮 20 games played/);
+    assert.match(shareText({ streak: 1, played: 1 }), /🔥 1-day streak · 🎮 1 game played/);
     assert.match(shareText({ streak: -1 }), /🔥 0/);
     assert.match(shareText({ streak: 1.5 }), /🔥 0/);
 });
 
-test('current streak reads browser-local stats and tolerates malformed data', () => {
-    const storage = createStorage({ 'elementle-stats': JSON.stringify({ currentStreak: 6 }) });
-    assert.equal(getCurrentStreak(storage), 6);
+test('current streak reads dated browser-local stats and tolerates malformed data', () => {
+    const storage = createStorage({
+        'elementle-stats': JSON.stringify({ currentStreak: 6, lastPlayedDate: '2026-08-30' })
+    });
+    const today = new Date('2026-08-31T12:00:00Z');
+    assert.equal(getCurrentStreak(storage, today), 6);
 
     storage.setItem('elementle-stats', '{bad json');
-    assert.equal(getCurrentStreak(storage), 0);
+    assert.equal(getCurrentStreak(storage, today), 0);
 });
 
 test('bonus progress emojis are preserved in both modes', () => {
@@ -138,14 +145,14 @@ test('bonus progress emojis are preserved in both modes', () => {
         bonus1: { guessed: 2, total: 2, completed: true },
         bonus2: { won: true },
         bonus3: {
-            types: ['density', 'discovery_year', 'melting_point'],
-            results: [true, false, true]
+            types: ['density', 'discovery_year', 'melting_point', 'periodic_order', 'relative_atomic_mass'],
+            results: [true, false, true, true, true]
         }
     };
 
-    assert.deepEqual(buildBonusProgressLines(progress), ['🏘️', '⚖️', '🧱🌡️']);
-    assert.match(shareText({ progress }), /🏘️\n⚖️\n🧱🌡️/);
-    assert.match(shareText({ progress, mode: 'transparent' }), /🏘️\n⚖️\n🧱🌡️/);
+    assert.deepEqual(buildBonusProgressLines(progress), ['🏘️', '⚖️', '🧱🌡️🔢⚖️']);
+    assert.match(shareText({ progress }), /🏘️\n⚖️\n🧱🌡️🔢⚖️/);
+    assert.match(shareText({ progress, mode: 'transparent' }), /🏘️\n⚖️\n🧱🌡️🔢⚖️/);
 });
 
 test('main share state is available only for the date it was saved', () => {
@@ -213,9 +220,15 @@ test('cancelling the native share sheet does not show copied feedback', async ()
     assert.deepEqual(calls.timeouts, []);
 });
 
-test('share result keeps clipboard copying and copied feedback when native sharing is unavailable', async () => {
+test('clipboard sharing includes the total and actual streak for the active UTC puzzle', async () => {
     const copied = [];
     const { api, storage, toast, calls } = createShareWindow({
+        DailyPuzzle: {
+            getUtcDate: () => '2026-08-31',
+            isCurrentDay: () => true,
+            formatDate: date => date.split('-').reverse().join('/')
+        },
+        ElementleStats: { load: storage => stats.load(storage, new Date('2026-08-31T12:00:00Z')) },
         navigator: {
             clipboard: {
                 writeText(text) {
@@ -226,10 +239,14 @@ test('share result keeps clipboard copying and copied feedback when native shari
         }
     });
     saveShareState(api, storage);
+    storage.setItem('elementle-gameDate', '30/08/2026');
+    stats.recordMain(storage, true, 2, '28/08/2026');
+    stats.recordMain(storage, true, 3, '30/08/2026');
+    stats.recordMain(storage, true, 4, '31/08/2026');
 
     await api.shareResult();
 
-    assert.deepEqual(copied, [shareText()]);
+    assert.deepEqual(copied, [shareText({ streak: 2, played: 3 })]);
     assert.equal(toast.style.display, 'block');
     assert.deepEqual(calls.timeouts.map(({ delay }) => delay), [2000]);
     assert.deepEqual(calls.prompts, []);
@@ -253,6 +270,8 @@ test('Bonus Round 3 saves trivia progress when initializing and answering', () =
         console,
         localStorage: storage,
         window: { GameProgress: { get() { return null; }, save() {} } },
+        DailyPuzzle: { startGame: () => dateStr },
+        ElementleShare: share,
         document: { addEventListener() {} }
     });
     vm.runInContext(fs.readFileSync('js/script_bonus3.js', 'utf8'), context);

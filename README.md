@@ -31,18 +31,15 @@ python3 -m http.server 8080
 
 ## Sharing results
 
-After completing a game, **Share result** copies a privacy-preserving result: the score and five-square periodic-table vicinity indicator for each guess. Choose **Share transparently** to include the detailed letter feedback instead.
+After completing a game, **Share result** copies the score and five-square periodic-table vicinity indicator for each guess. Choose **Share transparently** to include the detailed letter feedback. Both formats include your total games played and current streak of daily wins.
 
 ---
 
 ## Daily element update
 
-GitHub Actions runs `.github/workflows/daily.yml` every day at 00:00 UTC:
-1. Installs Python dependencies (`mendeleev`)
-2. Runs `generate_daily.py`, which writes `data/daily_element.json`
-3. Commits and pushes the updated file
+The browser selects a new puzzle at 00:00 UTC. Each 118-day cycle shuffles the whole periodic table, giving every element one turn. All rounds use the same element for that UTC date, with built-in trivia available while the scheduled quiz is being published.
 
-The JS fallback (`getDailyElement` in `script.js`) uses the same deterministic formula (days since 2024-01-01 UTC, modulo 118) so the correct element is shown even if the JSON hasn't loaded yet.
+The daily GitHub Actions workflow runs `generate_daily.py` at 00:00 UTC to create additional trivia for the same element. It commits `data/daily_element.json` and publishes the site to GitHub Pages.
 
 ---
 

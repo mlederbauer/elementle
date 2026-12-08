@@ -1,4 +1,5 @@
 const MAX_ATTEMPTS = 6;
+const gameDate = DailyPuzzle.startGame();
 let elements = [];
 let elementDataArray = [];
 let selectedElement = "";
@@ -44,79 +45,28 @@ function normalizeName(name) {
     return trimmed.charAt(0).toUpperCase() + trimmed.slice(1).toLowerCase();
 }
 
-function formatDailyDate(isoDate) {
-    if (typeof isoDate !== 'string') return '';
-    const parts = isoDate.split('-');
-    if (parts.length !== 3) return '';
-    const [year, month, day] = parts;
-    if (!year || !month || !day) return '';
-    return `${day}/${month}/${year}`;
-}
-
-function getTodayShareDate() {
-    return new Date().toLocaleDateString('en-GB', { day: '2-digit', month: '2-digit', year: 'numeric' });
-}
-
-function getTodayUtcShareDate() {
-    const now = new Date();
-    return `${String(now.getUTCDate()).padStart(2, '0')}/${String(now.getUTCMonth() + 1).padStart(2, '0')}/${now.getUTCFullYear()}`;
-}
-
 // ── Data loading ──────────────────────────────────────────────────────────────
 
-function fetchData() {
-    fetch('data/elements_simple.json')
-        .then(response => response.json())
-        .then(data => {
-            elementDataArray = data;
-            elements = data.map(item => item.Element);
-            populateGrid();
-            populateDatalist();
-            return fetch('data/daily_element.json');
-        })
-        .then(response => response.json())
-        .then(daily => {
-            selectedElement = daily.element || getDailyElement();
-            const shareDate = formatDailyDate(daily.date);
-            if (shareDate) {
-                localStorage.setItem('elementle-gameDate', shareDate);
-                ensureShareProgressDate(shareDate);
-            }
-            saveSelectedElementToLocalStorage();
-            restoreMainProgress(shareDate || getTodayShareDate());
-            openRequestedStats();
-        })
-        .catch(() => {
-            selectedElement = getDailyElement();
-            const shareDate = getTodayUtcShareDate();
-            localStorage.setItem('elementle-gameDate', shareDate);
-            ensureShareProgressDate(shareDate);
-            saveSelectedElementToLocalStorage();
-            restoreMainProgress(shareDate);
-            openRequestedStats();
-        });
-}
-
-function getDailyElement() {
-    const startDate = Date.UTC(2024, 0, 1);
-    const now = new Date();
-    const todayUtc = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
-    const dayIndex = Math.floor((todayUtc - startDate) / 86400000);
-    // Mulberry32 seeded PRNG: non-sequential but deterministic per day
-    let state = (dayIndex + 0x6D2B79F5) | 0;
-    state = Math.imul(state ^ (state >>> 15), state | 1);
-    state ^= state + Math.imul(state ^ (state >>> 7), state | 61);
-    const rand = ((state ^ (state >>> 14)) >>> 0) / 4294967296;
-    return elements[Math.floor(rand * elements.length)];
-}
-
-function getGameDate() {
-    return localStorage.getItem('elementle-gameDate') || getTodayShareDate();
+async function fetchData() {
+    try {
+        elementDataArray = await DailyPuzzle.loadElements();
+    } catch (error) {
+        displayMessage('Could not load the game. Refresh to try again.', 'var(--grey)');
+        return;
+    }
+    if (!DailyPuzzle.isCurrentDay()) return;
+    elements = elementDataArray.map(item => item.Element);
+    selectedElement = DailyPuzzle.getGameElement(elementDataArray).Element;
+    populateGrid();
+    populateDatalist();
+    restoreMainProgress(gameDate);
+    openRequestedStats();
 }
 
 function saveMainProgress(won = false) {
     if (!window.GameProgress) return;
-    GameProgress.save(getGameDate(), 'main', {
+    GameProgress.save(gameDate, 'main', {
+        element: selectedElement,
         guesses: guessNames,
         attempts,
         completed: gameOver,
@@ -207,6 +157,7 @@ function filterAutocomplete(query) {
 
 function closeAutocomplete() {
     const list = document.getElementById('autocompleteList');
+    if (!list) return;
     list.classList.remove('open');
     list.innerHTML = '';
 }
@@ -226,7 +177,7 @@ function moveAutocompleteSelection(dir) {
 // ── Core game logic ───────────────────────────────────────────────────────────
 
 function checkGuess() {
-    if (gameOver) return;
+    if (!DailyPuzzle.isCurrentDay() || !selectedElement || gameOver) return;
     const guessInput = document.getElementById("guessInput");
     const normalizedGuess = normalizeName(guessInput.value);
 
@@ -277,16 +228,11 @@ function endGame(won, usedAttempts) {
 
 function saveGameResultToLocalStorage(won) {
     try {
-        const dateStr = localStorage.getItem('elementle-gameDate') || getTodayShareDate();
         const selectedData = getElementData(selectedElement);
         const secretRows = guessNames.map(guess =>
             ElementleShare.buildSecretRow(getElementData(guess), selectedData)
         );
-        localStorage.setItem('elementle-guessHistory', JSON.stringify(guessHistory));
-        localStorage.setItem('elementle-won', JSON.stringify(won));
-        localStorage.setItem('elementle-gameDate', dateStr);
-        ensureShareProgressDate(dateStr);
-        ElementleShare.saveMainShareState(localStorage, dateStr, {
+        ElementleShare.saveMainShareState(localStorage, gameDate, {
             history: guessHistory,
             won,
             secretRows
@@ -448,17 +394,12 @@ function showBonusPageIcon() {
     const bonusBlock = document.createElement('div');
     bonusBlock.classList.add('bonus-link');
     bonusBlock.textContent = 'Bonus Round →';
-    bonusBlock.addEventListener('click', () => { window.location.href = 'bonus/bonuspage_1.html'; });
+    bonusBlock.addEventListener('click', () => {
+        if (DailyPuzzle.isCurrentDay()) window.location.href = 'bonus/bonuspage_1.html';
+    });
     inputContainer.innerHTML = '';
     inputContainer.appendChild(bonusBlock);
     document.getElementById('guessButton').style.display = 'none';
-}
-
-function saveSelectedElementToLocalStorage() {
-    try {
-        localStorage.setItem('selectedElement', selectedElement);
-    }
-    catch (e) { console.error('Failed to save to localStorage:', e); }
 }
 
 // ── Stats ─────────────────────────────────────────────────────────────────────
@@ -485,7 +426,7 @@ function loadStats() {
 }
 
 function updateStats(won, usedAttempts) {
-    window.ElementleStats?.recordMain(localStorage, won, usedAttempts);
+    window.ElementleStats?.recordMain(localStorage, won, usedAttempts, gameDate);
 }
 
 function openStats() {
@@ -543,17 +484,4 @@ function closeStats() {
 
 function closeStatsOnOverlay(e) {
     if (e.target === document.getElementById('statsModal')) closeStats();
-}
-
-// ── Share state ───────────────────────────────────────────────────────────────
-
-function ensureShareProgressDate(dateStr) {
-    try {
-        const stored = JSON.parse(localStorage.getItem('elementle-share-progress'));
-        if (!stored || stored.date !== dateStr) {
-            localStorage.setItem('elementle-share-progress', JSON.stringify({ date: dateStr }));
-        }
-    } catch (e) {
-        localStorage.setItem('elementle-share-progress', JSON.stringify({ date: dateStr }));
-    }
 }

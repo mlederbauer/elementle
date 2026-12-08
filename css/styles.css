@@ -394,6 +394,19 @@ button:disabled { background: var(--grey); cursor: not-allowed; }
   position: relative;
   text-align: center;
 }
+.defence-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  border: 0;
+  color: var(--text);
+}
+.defence-dialog::backdrop { background: rgba(0,0,0,0.45); }
+.defence-dialog p {
+  font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
 .modal-close {
   position: absolute;
   top: 12px;

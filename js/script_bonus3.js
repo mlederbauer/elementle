@@ -1,36 +1,20 @@
+const gameDate = DailyPuzzle.startGame();
 let quiz = [];
 let answered = 0;
 let score = 0;
 let questionResults = [];
 let selectedAnswers = [];
 
-function formatDailyDate(isoDate) {
-    if (typeof isoDate !== 'string') return '';
-    const parts = isoDate.split('-');
-    if (parts.length !== 3) return '';
-    const [year, month, day] = parts;
-    if (!year || !month || !day) return '';
-    return `${day}/${month}/${year}`;
-}
-
-function getTodayShareDate() {
-    return new Date().toLocaleDateString('en-GB', { day: '2-digit', month: '2-digit', year: 'numeric' });
-}
-
-function getGameDate() {
-    return localStorage.getItem('elementle-gameDate') || getTodayShareDate();
-}
-
 function saveBonus3Progress() {
     if (!window.GameProgress) return;
-    GameProgress.save(getGameDate(), 'bonus3', {
+    GameProgress.save(gameDate, 'bonus3', {
+        quiz,
         answers: selectedAnswers,
         completed: answered === quiz.length && quiz.length > 0
     });
 }
 
-function restoreBonus3Progress() {
-    const saved = window.GameProgress?.get(getGameDate(), 'bonus3');
+function restoreBonus3Progress(saved) {
     if (!saved || !Array.isArray(saved.answers) || saved.answers.length !== quiz.length) return;
     if (saved.answers.some((answer, index) => answer !== null && !quiz[index].options.some(option => option.text === answer))) return;
     selectedAnswers = saved.answers;
@@ -39,65 +23,34 @@ function restoreBonus3Progress() {
     score = questionResults.filter(result => result === true).length;
 }
 
-function syncShareDate(dateStr) {
-    if (!dateStr) return;
-    localStorage.setItem('elementle-gameDate', dateStr);
-    try {
-        const stored = JSON.parse(localStorage.getItem('elementle-share-progress'));
-        if (!stored || stored.date !== dateStr) {
-            localStorage.setItem('elementle-share-progress', JSON.stringify({ date: dateStr }));
-        }
-    } catch (e) {
-        localStorage.setItem('elementle-share-progress', JSON.stringify({ date: dateStr }));
-    }
-}
-
 document.addEventListener('DOMContentLoaded', main);
 
 async function main() {
-    let storedName = localStorage.getItem('selectedElement');
-
-    let targetElement = null;
-
+    let targetElement;
+    let saved;
     try {
-        const [elemResp, dailyResp] = await Promise.all([
-            fetch('../data/elements_simple.json'),
-            fetch('../data/daily_element.json'),
-        ]);
-        const elemData  = await elemResp.json();
-        const dailyData = await dailyResp.json();
-        syncShareDate(formatDailyDate(dailyData.date) || getTodayShareDate());
-
-        // Always use daily_element.json as the authoritative source
-        if (dailyData.element) {
-            storedName = dailyData.element;
-            quiz = dailyData.quiz || [];
+        const elements = await DailyPuzzle.loadElements();
+        if (!DailyPuzzle.isCurrentDay()) return;
+        targetElement = DailyPuzzle.getGameElement(elements);
+        saved = window.GameProgress?.get(gameDate, 'bonus3');
+        if (saved?.quiz?.length) {
+            quiz = saved.quiz;
         } else {
-            storedName = null;
+            quiz = await DailyPuzzle.loadQuiz(elements, targetElement);
+            saved = window.GameProgress?.get(gameDate, 'bonus3');
+            quiz = saved?.quiz?.length ? saved.quiz : quiz;
         }
-
-        if (storedName) {
-            targetElement = elemData.find(
-                el => el.Element.toLowerCase() === storedName.toLowerCase()
-            );
-        }
-    } catch (e) {
-        console.error('Failed to load data:', e);
+    } catch (error) {
+        showNoElement();
+        return;
     }
-
-    if (!targetElement) { showNoElement(); return; }
+    if (!DailyPuzzle.isCurrentDay()) return;
 
     document.getElementById('cardNumber').textContent = targetElement.AtomicNumber;
     document.getElementById('cardSymbol').textContent = targetElement.Symbol;
     document.getElementById('cardName').textContent   = targetElement.Element;
 
-    if (quiz.length === 0) {
-        document.getElementById('quiz').innerHTML =
-            '<p class="no-quiz">Quiz not available yet — check back after the daily update.</p>';
-        return;
-    }
-
-    restoreBonus3Progress();
+    restoreBonus3Progress(saved);
     renderQuiz();
 }
 
@@ -106,6 +59,8 @@ function renderQuiz() {
     container.innerHTML = '';
     if (selectedAnswers.length !== quiz.length) selectedAnswers = quiz.map(() => null);
     if (questionResults.length !== quiz.length) questionResults = quiz.map(() => null);
+    // Preserve the quiz on reload even if the scheduled trivia arrives after this page opens.
+    saveBonus3Progress();
     updateBonus3ShareProgress();
     quiz.forEach((q, qi) => {
         const block = document.createElement('div');
@@ -158,7 +113,7 @@ function revealAnswer(grid, chosen, q) {
 }
 
 function handleAnswer(qi, chosen, grid, q) {
-    if (selectedAnswers[qi] !== null) return;
+    if (!DailyPuzzle.isCurrentDay() || selectedAnswers[qi] !== null) return;
     revealAnswer(grid, chosen, q);
     selectedAnswers[qi] = chosen;
     if (chosen === q.correct) score++;
@@ -172,7 +127,7 @@ function handleAnswer(qi, chosen, grid, q) {
 
 function showResult() {
     window.Analytics?.trackOnce('bonus-3');
-    window.ElementleStats?.recordBonus(localStorage, getGameDate(), 'bonus3', score, quiz.length);
+    window.ElementleStats?.recordBonus(localStorage, gameDate, 'bonus3', score, quiz.length);
     const result = document.getElementById('result');
     const partialMsgs = [
         'Better luck tomorrow!',
@@ -194,9 +149,7 @@ function showResult() {
 }
 
 function updateBonus3ShareProgress() {
-    const dateStr = getShareDate();
-    const progress = loadShareProgress(dateStr);
-    progress.bonus3 = {
+    ElementleShare.saveBonusShareState(localStorage, gameDate, 'bonus3', {
         answered,
         total: quiz.length,
         score,
@@ -204,32 +157,12 @@ function updateBonus3ShareProgress() {
         questions: quiz.map(q => q.question),
         types: quiz.map(q => q.type || null),
         results: questionResults
-    };
-    saveShareProgress(progress);
-}
-
-function getShareDate() {
-    const fallbackDate = getTodayShareDate();
-    return localStorage.getItem('elementle-gameDate') || fallbackDate;
-}
-
-function loadShareProgress(dateStr) {
-    try {
-        const stored = JSON.parse(localStorage.getItem('elementle-share-progress'));
-        if (!stored || stored.date !== dateStr) return { date: dateStr };
-        return stored;
-    } catch (e) {
-        return { date: dateStr };
-    }
-}
-
-function saveShareProgress(progress) {
-    localStorage.setItem('elementle-share-progress', JSON.stringify(progress));
+    });
 }
 
 
 function showNoElement() {
     document.querySelector('.container').innerHTML = `
-        <p style="margin-bottom:16px">No element found — please play the main game first.</p>
+        <p style="margin-bottom:16px">Could not load the game. Refresh to try again.</p>
         <a href="../index.html" class="btn-home">Go to main game</a>`;
 }

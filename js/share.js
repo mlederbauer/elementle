@@ -1,8 +1,9 @@
 (function (root, factory) {
-    const api = factory(root);
+    const stats = typeof module !== 'undefined' && module.exports ? require('./stats.js') : null;
+    const api = factory(root, stats);
     if (typeof module !== 'undefined' && module.exports) module.exports = api;
     if (root) root.ElementleShare = api;
-})(typeof window !== 'undefined' ? window : null, function (root) {
+})(typeof window !== 'undefined' ? window : null, function (root, stats) {
     const MAX_ATTEMPTS = 6;
     const SHARE_PROGRESS_KEY = 'elementle-share-progress';
     const GREEN_SQUARE = '🟩';
@@ -30,7 +31,8 @@
         const triviaEmoji = {
             recycling_rate: '♻️', price_per_kg: '💰', discovery_year: '📅', abundance_crust: '🪨',
             discoverers: '🧑‍🔬', geochemical_class: '🧪', top_3_producers: '🌍', melting_point: '🌡️',
-            boiling_point: '🌡️', density: '🧱', electronegativity_pauling: '⚡', atomic_radius: '📏'
+            boiling_point: '🌡️', density: '🧱', electronegativity_pauling: '⚡', atomic_radius: '📏',
+            periodic_order: '🔢', relative_atomic_mass: '⚖️'
         };
         const neighbors = progress?.bonus1?.completed
             && progress.bonus1.guessed === progress.bonus1.total ? 1 : 0;
@@ -42,17 +44,18 @@
         return ['🏘️'.repeat(neighbors), '⚖️'.repeat(mass), trivia].filter(Boolean);
     }
 
-    function buildShareText({ dateStr, history, won, secretRows, progress, streak = 0, mode = 'secret' }) {
+    function buildShareText({ dateStr, history, won, secretRows, progress, streak = 0, played = 0, mode = 'secret' }) {
         const guessHistory = Array.isArray(history) ? history : [];
         const score = won ? `${guessHistory.length}/${MAX_ATTEMPTS}` : `X/${MAX_ATTEMPTS}`;
         const currentStreak = Number.isInteger(streak) && streak >= 0 ? streak : 0;
+        const gamesPlayed = Number.isInteger(played) && played >= 0 ? played : 0;
         const rows = mode === 'transparent'
             ? guessHistory.map(colors => (Array.isArray(colors) ? colors : [])
                 .map(color => ({ green: '🟩', yellow: '🟨', grey: '⬛' }[color] || '⬛')).join('')).join('\n')
             : guessHistory.map((_, index) => normalizeSecretRow(secretRows?.[index])).join('\n');
 
         return [
-            `🔥 ${currentStreak}`,
+            `🔥 ${currentStreak}-day streak · 🎮 ${gamesPlayed} ${gamesPlayed === 1 ? 'game' : 'games'} played`,
             `Elementle ${dateStr}  ${score}`,
             '',
             rows,
@@ -72,14 +75,18 @@
         }
     }
 
-    function saveMainShareState(storage, dateStr, main) {
+    function saveRoundShareState(storage, dateStr, round, state) {
         const progress = getShareProgress(storage, dateStr);
-        progress.main = {
+        progress[round] = state;
+        storage.setItem(SHARE_PROGRESS_KEY, JSON.stringify(progress));
+    }
+
+    function saveMainShareState(storage, dateStr, main) {
+        saveRoundShareState(storage, dateStr, 'main', {
             history: Array.isArray(main.history) ? main.history : [],
             won: !!main.won,
             secretRows: Array.isArray(main.secretRows) ? main.secretRows : []
-        };
-        storage.setItem(SHARE_PROGRESS_KEY, JSON.stringify(progress));
+        });
     }
 
     function getMainShareState(progress) {
@@ -91,17 +98,8 @@
         };
     }
 
-    function getCurrentStreak(storage) {
-        try {
-            if (root?.ElementleStats?.getCurrentStreak) {
-                return root.ElementleStats.getCurrentStreak(storage);
-            }
-            const stats = JSON.parse(storage.getItem('elementle-stats'));
-            return Number.isInteger(stats?.currentStreak) && stats.currentStreak >= 0
-                ? stats.currentStreak : 0;
-        } catch (e) {
-            return 0;
-        }
+    function getCurrentStreak(storage, now) {
+        return (root?.ElementleStats || stats)?.getCurrentStreak(storage, now) ?? 0;
     }
 
     function copyTextToClipboard(text) {
@@ -128,23 +126,29 @@
     }
 
     function shareResult(mode = 'secret') {
+        const now = new Date();
+        const dailyPuzzle = root.DailyPuzzle;
+        if (dailyPuzzle?.isCurrentDay() === false) return;
+
         const storage = root.localStorage;
-        const fallbackDate = new Date().toLocaleDateString('en-GB', {
-            day: '2-digit', month: '2-digit', year: 'numeric'
-        });
-        let dateStr = fallbackDate;
-        try {
-            dateStr = storage.getItem('elementle-gameDate') || fallbackDate;
-        } catch (e) { /* use the current date when storage is unavailable */ }
+        let dateStr = dailyPuzzle?.formatDate(dailyPuzzle.getUtcDate(now));
+        if (!dateStr) {
+            dateStr = now.toISOString().slice(0, 10).split('-').reverse().join('/');
+            try {
+                dateStr = storage.getItem('elementle-gameDate') || dateStr;
+            } catch (e) { /* use the current date when storage is unavailable */ }
+        }
         const progress = getShareProgress(storage, dateStr);
         const main = getMainShareState(progress);
+        const localStats = (root.ElementleStats || stats)?.load(storage, now);
         const text = buildShareText({
             dateStr,
             history: main.history,
             won: main.won,
             secretRows: main.secretRows,
             progress,
-            streak: getCurrentStreak(storage),
+            streak: localStats?.currentStreak,
+            played: localStats?.played,
             mode
         });
         root.Analytics?.trackOnce('share');
@@ -166,5 +170,8 @@
         root.document.getElementById('shareControls').classList.add('visible');
     }
 
-    return { buildSecretRow, buildBonusProgressLines, buildShareText, getShareProgress, saveMainShareState, getMainShareState, getCurrentStreak, shareResult, showShareControls };
+    return {
+        buildSecretRow, buildBonusProgressLines, buildShareText, getShareProgress, saveMainShareState,
+        saveBonusShareState: saveRoundShareState, getMainShareState, getCurrentStreak, shareResult, showShareControls
+    };
 });

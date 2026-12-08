@@ -1,5 +1,6 @@
 const MAX_ATTEMPTS = 4;
 const CORRECT_THRESHOLD = 1.0; // within 1 u counts as correct
+const gameDate = DailyPuzzle.startGame();
 
 let targetElement = null;
 let attemptsLeft = MAX_ATTEMPTS;
@@ -7,26 +8,9 @@ let lastDirection = '';
 let lastWarmth = '▫️▫️▫️▫️▫️';
 let massGuesses = [];
 
-function formatDailyDate(isoDate) {
-    if (typeof isoDate !== 'string') return '';
-    const parts = isoDate.split('-');
-    if (parts.length !== 3) return '';
-    const [year, month, day] = parts;
-    if (!year || !month || !day) return '';
-    return `${day}/${month}/${year}`;
-}
-
-function getTodayShareDate() {
-    return new Date().toLocaleDateString('en-GB', { day: '2-digit', month: '2-digit', year: 'numeric' });
-}
-
-function getGameDate() {
-    return localStorage.getItem('elementle-gameDate') || getTodayShareDate();
-}
-
 function saveBonus2Progress(completed = false, won = false) {
     if (!window.GameProgress) return;
-    GameProgress.save(getGameDate(), 'bonus2', {
+    GameProgress.save(gameDate, 'bonus2', {
         guesses: massGuesses,
         attemptsLeft,
         completed: !!completed,
@@ -35,7 +19,7 @@ function saveBonus2Progress(completed = false, won = false) {
 }
 
 function restoreBonus2Progress() {
-    const saved = window.GameProgress?.get(getGameDate(), 'bonus2');
+    const saved = window.GameProgress?.get(gameDate, 'bonus2');
     if (!saved || !Array.isArray(saved.guesses) || saved.guesses.some(guess => typeof guess !== 'number' || !Number.isFinite(guess))) return;
 
     saved.guesses.forEach(guess => {
@@ -52,49 +36,17 @@ function restoreBonus2Progress() {
     if (saved.completed) endGame(saved.won, true);
 }
 
-function syncShareDate(dateStr) {
-    if (!dateStr) return;
-    localStorage.setItem('elementle-gameDate', dateStr);
-    try {
-        const stored = JSON.parse(localStorage.getItem('elementle-share-progress'));
-        if (!stored || stored.date !== dateStr) {
-            localStorage.setItem('elementle-share-progress', JSON.stringify({ date: dateStr }));
-        }
-    } catch (e) {
-        localStorage.setItem('elementle-share-progress', JSON.stringify({ date: dateStr }));
-    }
-}
-
 document.addEventListener('DOMContentLoaded', main);
 
 async function main() {
-    let storedName = localStorage.getItem('selectedElement');
-
     try {
-        const resp = await fetch('../data/daily_element.json');
-        const daily = await resp.json();
-        syncShareDate(formatDailyDate(daily.date) || getTodayShareDate());
-        if (daily.element) {
-            storedName = daily.element;
-        } else {
-            storedName = null;
-        }
-    } catch (e) {
-        console.error('Failed to fetch daily element:', e);
-    }
-
-    if (!storedName) { showNoElement(); return; }
-
-    try {
-        const resp = await fetch('../data/elements_simple.json');
-        const data = await resp.json();
-        targetElement = data.find(el => el.Element.toLowerCase() === storedName.toLowerCase());
-    } catch (e) {
-        console.error('Failed to load element data:', e);
+        const elements = await DailyPuzzle.loadElements();
+        if (!DailyPuzzle.isCurrentDay()) return;
+        targetElement = DailyPuzzle.getGameElement(elements);
+    } catch (error) {
+        showNoElement();
         return;
     }
-
-    if (!targetElement) { showNoElement(); return; }
 
     renderElementCard();
     restoreBonus2Progress();
@@ -110,6 +62,7 @@ function renderElementCard() {
 
 function handleGuess(e) {
     e.preventDefault();
+    if (!DailyPuzzle.isCurrentDay()) return;
     const input = document.getElementById('guessInput');
     const raw   = parseFloat(input.value);
 
@@ -175,7 +128,7 @@ function updateAttemptsDisplay() {
 
 function endGame(won) {
     window.Analytics?.trackOnce('bonus-2');
-    window.ElementleStats?.recordBonus(localStorage, getGameDate(), 'bonus2', won ? 1 : 0);
+    window.ElementleStats?.recordBonus(localStorage, gameDate, 'bonus2', won ? 1 : 0);
     document.getElementById('guessForm').style.display = 'none';
 
     // Reveal the atomic mass on the card
@@ -200,38 +153,14 @@ function endGame(won) {
 }
 
 function updateBonus2ShareProgress(won, completed) {
-    const dateStr = getShareDate();
-    const progress = loadShareProgress(dateStr);
-    progress.bonus2 = {
+    ElementleShare.saveBonusShareState(localStorage, gameDate, 'bonus2', {
         attemptsUsed: MAX_ATTEMPTS - attemptsLeft,
         maxAttempts: MAX_ATTEMPTS,
         won: !!won,
         completed: !!completed,
         lastDirection,
         lastWarmth
-    };
-    saveShareProgress(progress);
-}
-
-// ── Share ─────────────────────────────────────────────────────────────────────
-
-function getShareDate() {
-    const fallbackDate = getTodayShareDate();
-    return localStorage.getItem('elementle-gameDate') || fallbackDate;
-}
-
-function loadShareProgress(dateStr) {
-    try {
-        const stored = JSON.parse(localStorage.getItem('elementle-share-progress'));
-        if (!stored || stored.date !== dateStr) return { date: dateStr };
-        return stored;
-    } catch (e) {
-        return { date: dateStr };
-    }
-}
-
-function saveShareProgress(progress) {
-    localStorage.setItem('elementle-share-progress', JSON.stringify(progress));
+    });
 }
 
 
@@ -241,6 +170,6 @@ function setError(msg) {
 
 function showNoElement() {
     document.querySelector('.container').innerHTML = `
-        <p style="margin-bottom:16px">No element found — please play the main game first.</p>
+        <p style="margin-bottom:16px">Could not load the game. Refresh to try again.</p>
         <a href="../index.html" class="btn-home">Go to main game</a>`;
 }

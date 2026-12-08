@@ -1,76 +1,76 @@
 {
-  "date": "2026-09-23",
-  "element": "Oganesson",
-  "atomicNumber": 118,
-  "symbol": "Og",
+  "date": "2026-12-08",
+  "element": "Dubnium",
+  "atomicNumber": 105,
+  "symbol": "Db",
   "quiz": [
     {
-      "question": "When was Oganesson first discovered?",
+      "question": "When was Dubnium first discovered?",
       "options": [
         {
-          "text": "1917",
-          "element": "Protactinium"
-        },
-        {
-          "text": "1860",
-          "element": "Cesium"
-        },
-        {
-          "text": "2002",
-          "element": "Oganesson"
-        },
-        {
           "text": "1940",
-          "element": "Plutonium"
+          "element": "Astatine"
+        },
+        {
+          "text": "1949",
+          "element": "Berkelium"
+        },
+        {
+          "text": "1970",
+          "element": "Dubnium"
+        },
+        {
+          "text": "1925",
+          "element": "Rhenium"
         }
       ],
-      "correct": "2002",
+      "correct": "1970",
       "type": "discovery_year"
     },
     {
-      "question": "Who discovered Oganesson?",
+      "question": "Who discovered Dubnium?",
       "options": [
         {
-          "text": "Fredrich Soddy, John Cranston, Otto Hahn, Lise Meitner",
-          "element": "Protactinium"
+          "text": "Walter Noddack, Ida Tacke, Otto Berg",
+          "element": "Rhenium"
         },
         {
-          "text": "G.T.Seaborg, J.W.Kennedy, E.M.McMillan, A.C.Wohl",
-          "element": "Plutonium"
+          "text": "G.T.Seaborg, S.G.Tompson, A.Ghiorso",
+          "element": "Berkelium"
         },
         {
-          "text": "Gustov Kirchoff, Robert Bunsen",
-          "element": "Cesium"
+          "text": "D.R.Corson, K.R.MacKenzie, E.Segr\u00e9",
+          "element": "Astatine"
         },
         {
-          "text": "Joint Institute for Nuclear Research",
-          "element": "Oganesson"
+          "text": "A. Ghiorso, et al",
+          "element": "Dubnium"
         }
       ],
-      "correct": "Joint Institute for Nuclear Research",
+      "correct": "A. Ghiorso, et al",
       "type": "discoverers"
     },
     {
-      "question": "What is the density of Oganesson?",
+      "question": "What is the density of Dubnium?",
       "options": [
         {
-          "text": "1.87 g/cm\u00b3",
-          "element": "Cesium"
+          "text": "14.8 g/cm\u00b3",
+          "element": "Berkelium"
+        },
+        {
+          "text": "29.3 g/cm\u00b3",
+          "element": "Dubnium"
         },
         {
           "text": "7 g/cm\u00b3",
-          "element": "Oganesson"
+          "element": "Astatine"
         },
         {
-          "text": "19.7 g/cm\u00b3",
-          "element": "Plutonium"
-        },
-        {
-          "text": "15.4 g/cm\u00b3",
-          "element": "Protactinium"
+          "text": "20.8 g/cm\u00b3",
+          "element": "Rhenium"
         }
       ],
-      "correct": "7 g/cm\u00b3",
+      "correct": "29.3 g/cm\u00b3",
       "type": "density"
     }
   ]

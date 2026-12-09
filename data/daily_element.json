@@ -1,77 +1,100 @@
 {
-  "date": "2026-12-08",
-  "element": "Dubnium",
-  "atomicNumber": 105,
-  "symbol": "Db",
+  "date": "2026-12-09",
+  "element": "Praseodymium",
+  "atomicNumber": 59,
+  "symbol": "Pr",
   "quiz": [
     {
-      "question": "When was Dubnium first discovered?",
+      "question": "What is the geochemical class of Praseodymium?",
       "options": [
         {
-          "text": "1940",
-          "element": "Astatine"
+          "text": "U/Th decay series",
+          "element": "Francium"
         },
         {
-          "text": "1949",
-          "element": "Berkelium"
+          "text": "rare earth & related",
+          "element": "Praseodymium"
         },
         {
-          "text": "1970",
-          "element": "Dubnium"
+          "text": "first series transition metal",
+          "element": "Cobalt"
         },
         {
-          "text": "1925",
-          "element": "Rhenium"
+          "text": "semi-volatile",
+          "element": "Antimony"
         }
       ],
-      "correct": "1970",
+      "correct": "rare earth & related",
+      "type": "geochemical_class"
+    },
+    {
+      "question": "What is the approximate price of Praseodymium per kilogram?",
+      "options": [
+        {
+          "text": "$103/kg",
+          "element": "Praseodymium"
+        },
+        {
+          "text": "$3.68/kg",
+          "element": "Boron"
+        },
+        {
+          "text": "$31.4/kg",
+          "element": "Europium"
+        },
+        {
+          "text": "$5.79/kg",
+          "element": "Antimony"
+        }
+      ],
+      "correct": "$103/kg",
+      "type": "price_per_kg"
+    },
+    {
+      "question": "Which countries are the top producers of Praseodymium?",
+      "options": [
+        {
+          "text": "1) China  2) Russia  3) Malaysia",
+          "element": "Praseodymium"
+        },
+        {
+          "text": "1) DRC  2) China  3) Zambia",
+          "element": "Cobalt"
+        },
+        {
+          "text": "1) China  2) Bolivia  3) Tajikistan",
+          "element": "Antimony"
+        },
+        {
+          "text": "1) Turkey  2) USA  3) Chile",
+          "element": "Boron"
+        }
+      ],
+      "correct": "1) China  2) Russia  3) Malaysia",
+      "type": "top_3_producers"
+    },
+    {
+      "question": "When was Praseodymium first discovered?",
+      "options": [
+        {
+          "text": "1808",
+          "element": "Boron"
+        },
+        {
+          "text": "1998",
+          "element": "Flerovium"
+        },
+        {
+          "text": "1901",
+          "element": "Europium"
+        },
+        {
+          "text": "1885",
+          "element": "Praseodymium"
+        }
+      ],
+      "correct": "1885",
       "type": "discovery_year"
-    },
-    {
-      "question": "Who discovered Dubnium?",
-      "options": [
-        {
-          "text": "Walter Noddack, Ida Tacke, Otto Berg",
-          "element": "Rhenium"
-        },
-        {
-          "text": "G.T.Seaborg, S.G.Tompson, A.Ghiorso",
-          "element": "Berkelium"
-        },
-        {
-          "text": "D.R.Corson, K.R.MacKenzie, E.Segr\u00e9",
-          "element": "Astatine"
-        },
-        {
-          "text": "A. Ghiorso, et al",
-          "element": "Dubnium"
-        }
-      ],
-      "correct": "A. Ghiorso, et al",
-      "type": "discoverers"
-    },
-    {
-      "question": "What is the density of Dubnium?",
-      "options": [
-        {
-          "text": "14.8 g/cm\u00b3",
-          "element": "Berkelium"
-        },
-        {
-          "text": "29.3 g/cm\u00b3",
-          "element": "Dubnium"
-        },
-        {
-          "text": "7 g/cm\u00b3",
-          "element": "Astatine"
-        },
-        {
-          "text": "20.8 g/cm\u00b3",
-          "element": "Rhenium"
-        }
-      ],
-      "correct": "29.3 g/cm\u00b3",
-      "type": "density"
     }
   ]
 }

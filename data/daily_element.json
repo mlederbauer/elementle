@@ -1,99 +1,99 @@
 {
-  "date": "2026-12-09",
-  "element": "Praseodymium",
-  "atomicNumber": 59,
-  "symbol": "Pr",
+  "date": "2026-12-10",
+  "element": "Lutetium",
+  "atomicNumber": 71,
+  "symbol": "Lu",
   "quiz": [
     {
-      "question": "What is the geochemical class of Praseodymium?",
+      "question": "What is the crustal abundance of Lutetium?",
       "options": [
         {
-          "text": "U/Th decay series",
-          "element": "Francium"
+          "text": "66.5 mg/kg",
+          "element": "Cerium"
         },
         {
-          "text": "rare earth & related",
-          "element": "Praseodymium"
+          "text": "20,900 mg/kg",
+          "element": "Potassium"
         },
         {
-          "text": "first series transition metal",
-          "element": "Cobalt"
+          "text": "0.8 mg/kg",
+          "element": "Lutetium"
         },
         {
-          "text": "semi-volatile",
-          "element": "Antimony"
+          "text": "1.2 mg/kg",
+          "element": "Molybdenum"
         }
       ],
-      "correct": "rare earth & related",
-      "type": "geochemical_class"
+      "correct": "0.8 mg/kg",
+      "type": "abundance_crust"
     },
     {
-      "question": "What is the approximate price of Praseodymium per kilogram?",
+      "question": "What is the approximate price of Lutetium per kilogram?",
       "options": [
         {
-          "text": "$103/kg",
-          "element": "Praseodymium"
+          "text": "$4.57/kg",
+          "element": "Cerium"
         },
         {
-          "text": "$3.68/kg",
-          "element": "Boron"
+          "text": "$643/kg",
+          "element": "Lutetium"
         },
         {
-          "text": "$31.4/kg",
-          "element": "Europium"
+          "text": "$40.1/kg",
+          "element": "Molybdenum"
         },
         {
-          "text": "$5.79/kg",
-          "element": "Antimony"
+          "text": "$660,000/kg",
+          "element": "Neptunium"
         }
       ],
-      "correct": "$103/kg",
+      "correct": "$643/kg",
       "type": "price_per_kg"
     },
     {
-      "question": "Which countries are the top producers of Praseodymium?",
+      "question": "Who discovered Lutetium?",
       "options": [
         {
-          "text": "1) China  2) Russia  3) Malaysia",
-          "element": "Praseodymium"
+          "text": "D.R.Corson, K.R.MacKenzie, E.Segr\u00e9",
+          "element": "Astatine"
         },
         {
-          "text": "1) DRC  2) China  3) Zambia",
-          "element": "Cobalt"
+          "text": "A. Ghiorso, et al",
+          "element": "Dubnium"
         },
         {
-          "text": "1) China  2) Bolivia  3) Tajikistan",
-          "element": "Antimony"
+          "text": "Heavy Ion Research Laboratory (HIRL)",
+          "element": "Bohrium"
         },
         {
-          "text": "1) Turkey  2) USA  3) Chile",
-          "element": "Boron"
+          "text": "Georges Urbain",
+          "element": "Lutetium"
         }
       ],
-      "correct": "1) China  2) Russia  3) Malaysia",
-      "type": "top_3_producers"
+      "correct": "Georges Urbain",
+      "type": "discoverers"
     },
     {
-      "question": "When was Praseodymium first discovered?",
+      "question": "When was Lutetium first discovered?",
       "options": [
         {
-          "text": "1808",
-          "element": "Boron"
+          "text": "1907",
+          "element": "Lutetium"
         },
         {
-          "text": "1998",
-          "element": "Flerovium"
+          "text": "1976",
+          "element": "Bohrium"
         },
         {
-          "text": "1901",
-          "element": "Europium"
+          "text": "1940",
+          "element": "Astatine"
         },
         {
-          "text": "1885",
-          "element": "Praseodymium"
+          "text": "1970",
+          "element": "Dubnium"
         }
       ],
-      "correct": "1885",
+      "correct": "1907",
       "type": "discovery_year"
     }
   ]

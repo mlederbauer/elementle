@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-10",
-  "element": "Lutetium",
-  "atomicNumber": 71,
-  "symbol": "Lu",
+  "date": "2026-12-11",
+  "element": "Francium",
+  "atomicNumber": 87,
+  "symbol": "Fr",
   "quiz": [
     {
-      "question": "What is the crustal abundance of Lutetium?",
+      "question": "Who discovered Francium?",
       "options": [
-        {
-          "text": "66.5 mg/kg",
-          "element": "Cerium"
-        },
-        {
-          "text": "20,900 mg/kg",
-          "element": "Potassium"
-        },
-        {
-          "text": "0.8 mg/kg",
-          "element": "Lutetium"
-        },
-        {
-          "text": "1.2 mg/kg",
-          "element": "Molybdenum"
-        }
-      ],
-      "correct": "0.8 mg/kg",
-      "type": "abundance_crust"
-    },
-    {
-      "question": "What is the approximate price of Lutetium per kilogram?",
-      "options": [
-        {
-          "text": "$4.57/kg",
-          "element": "Cerium"
-        },
-        {
-          "text": "$643/kg",
-          "element": "Lutetium"
-        },
-        {
-          "text": "$40.1/kg",
-          "element": "Molybdenum"
-        },
-        {
-          "text": "$660,000/kg",
-          "element": "Neptunium"
-        }
-      ],
-      "correct": "$643/kg",
-      "type": "price_per_kg"
-    },
-    {
-      "question": "Who discovered Lutetium?",
-      "options": [
-        {
-          "text": "D.R.Corson, K.R.MacKenzie, E.Segr\u00e9",
-          "element": "Astatine"
-        },
         {
           "text": "A. Ghiorso, et al",
-          "element": "Dubnium"
+          "element": "Rutherfordium"
         },
         {
-          "text": "Heavy Ion Research Laboratory (HIRL)",
-          "element": "Bohrium"
+          "text": "Marguerite Derey",
+          "element": "Francium"
         },
         {
           "text": "Georges Urbain",
           "element": "Lutetium"
+        },
+        {
+          "text": "Joint Institute for Nuclear Research",
+          "element": "Moscovium"
         }
       ],
-      "correct": "Georges Urbain",
+      "correct": "Marguerite Derey",
       "type": "discoverers"
     },
     {
-      "question": "When was Lutetium first discovered?",
+      "question": "What is the geochemical class of Francium?",
       "options": [
+        {
+          "text": "volatile",
+          "element": "Helium"
+        },
+        {
+          "text": "noble metal",
+          "element": "Ruthenium"
+        },
+        {
+          "text": "U/Th decay series",
+          "element": "Francium"
+        },
+        {
+          "text": "rare earth & related",
+          "element": "Lutetium"
+        }
+      ],
+      "correct": "U/Th decay series",
+      "type": "geochemical_class"
+    },
+    {
+      "question": "When was Francium first discovered?",
+      "options": [
+        {
+          "text": "2003",
+          "element": "Moscovium"
+        },
+        {
+          "text": "1939",
+          "element": "Francium"
+        },
         {
           "text": "1907",
           "element": "Lutetium"
         },
         {
-          "text": "1976",
-          "element": "Bohrium"
-        },
-        {
-          "text": "1940",
-          "element": "Astatine"
-        },
-        {
-          "text": "1970",
-          "element": "Dubnium"
+          "text": "1969",
+          "element": "Rutherfordium"
         }
       ],
-      "correct": "1907",
+      "correct": "1939",
       "type": "discovery_year"
+    },
+    {
+      "question": "What is the melting point of Francium?",
+      "options": [
+        {
+          "text": "21 \u00b0C",
+          "element": "Francium"
+        },
+        {
+          "text": "2,330 \u00b0C",
+          "element": "Ruthenium"
+        },
+        {
+          "text": "1,500 \u00b0C",
+          "element": "Cobalt"
+        },
+        {
+          "text": "1,660 \u00b0C",
+          "element": "Lutetium"
+        }
+      ],
+      "correct": "21 \u00b0C",
+      "type": "melting_point"
     }
   ]
 }

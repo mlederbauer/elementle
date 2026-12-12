@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-11",
-  "element": "Francium",
-  "atomicNumber": 87,
-  "symbol": "Fr",
+  "date": "2026-12-12",
+  "element": "Tellurium",
+  "atomicNumber": 52,
+  "symbol": "Te",
   "quiz": [
     {
-      "question": "Who discovered Francium?",
+      "question": "When was Tellurium first discovered?",
       "options": [
         {
-          "text": "A. Ghiorso, et al",
-          "element": "Rutherfordium"
+          "text": "1774",
+          "element": "Chlorine"
         },
         {
-          "text": "Marguerite Derey",
-          "element": "Francium"
+          "text": "1778",
+          "element": "Molybdenum"
         },
         {
-          "text": "Georges Urbain",
-          "element": "Lutetium"
+          "text": "1782",
+          "element": "Tellurium"
         },
         {
-          "text": "Joint Institute for Nuclear Research",
-          "element": "Moscovium"
+          "text": "1863",
+          "element": "Indium"
         }
       ],
-      "correct": "Marguerite Derey",
-      "type": "discoverers"
-    },
-    {
-      "question": "What is the geochemical class of Francium?",
-      "options": [
-        {
-          "text": "volatile",
-          "element": "Helium"
-        },
-        {
-          "text": "noble metal",
-          "element": "Ruthenium"
-        },
-        {
-          "text": "U/Th decay series",
-          "element": "Francium"
-        },
-        {
-          "text": "rare earth & related",
-          "element": "Lutetium"
-        }
-      ],
-      "correct": "U/Th decay series",
-      "type": "geochemical_class"
-    },
-    {
-      "question": "When was Francium first discovered?",
-      "options": [
-        {
-          "text": "2003",
-          "element": "Moscovium"
-        },
-        {
-          "text": "1939",
-          "element": "Francium"
-        },
-        {
-          "text": "1907",
-          "element": "Lutetium"
-        },
-        {
-          "text": "1969",
-          "element": "Rutherfordium"
-        }
-      ],
-      "correct": "1939",
+      "correct": "1782",
       "type": "discovery_year"
     },
     {
-      "question": "What is the melting point of Francium?",
+      "question": "Who discovered Tellurium?",
       "options": [
         {
-          "text": "21 \u00b0C",
-          "element": "Francium"
+          "text": "Franz M\u00fcller von Reichenstein",
+          "element": "Tellurium"
         },
         {
-          "text": "2,330 \u00b0C",
-          "element": "Ruthenium"
+          "text": "Known to the ancients.",
+          "element": "Arsenic"
         },
         {
-          "text": "1,500 \u00b0C",
-          "element": "Cobalt"
+          "text": "Carl Wilhelm Scheele",
+          "element": "Chlorine"
         },
         {
-          "text": "1,660 \u00b0C",
-          "element": "Lutetium"
+          "text": "Ferdinand Reich, T. Richter",
+          "element": "Indium"
         }
       ],
-      "correct": "21 \u00b0C",
-      "type": "melting_point"
+      "correct": "Franz M\u00fcller von Reichenstein",
+      "type": "discoverers"
+    },
+    {
+      "question": "What is the crustal abundance of Tellurium?",
+      "options": [
+        {
+          "text": "145 mg/kg",
+          "element": "Chlorine"
+        },
+        {
+          "text": "1.8 mg/kg",
+          "element": "Arsenic"
+        },
+        {
+          "text": "0.25 mg/kg",
+          "element": "Indium"
+        },
+        {
+          "text": "0.001 mg/kg",
+          "element": "Tellurium"
+        }
+      ],
+      "correct": "0.001 mg/kg",
+      "type": "abundance_crust"
+    },
+    {
+      "question": "What is the approximate price of Tellurium per kilogram?",
+      "options": [
+        {
+          "text": "$0.999/kg",
+          "element": "Arsenic"
+        },
+        {
+          "text": "$167/kg",
+          "element": "Indium"
+        },
+        {
+          "text": "$0.082/kg",
+          "element": "Chlorine"
+        },
+        {
+          "text": "$63.5/kg",
+          "element": "Tellurium"
+        }
+      ],
+      "correct": "$63.5/kg",
+      "type": "price_per_kg"
     }
   ]
 }

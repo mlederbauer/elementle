@@ -1,100 +1,77 @@
 {
-  "date": "2026-12-12",
-  "element": "Tellurium",
-  "atomicNumber": 52,
-  "symbol": "Te",
+  "date": "2026-12-13",
+  "element": "Dubnium",
+  "atomicNumber": 105,
+  "symbol": "Db",
   "quiz": [
     {
-      "question": "When was Tellurium first discovered?",
+      "question": "When was Dubnium first discovered?",
       "options": [
         {
-          "text": "1774",
-          "element": "Chlorine"
+          "text": "1970",
+          "element": "Dubnium"
         },
         {
-          "text": "1778",
-          "element": "Molybdenum"
+          "text": "1940",
+          "element": "Plutonium"
         },
         {
-          "text": "1782",
-          "element": "Tellurium"
+          "text": "1952",
+          "element": "Einsteinium"
         },
         {
-          "text": "1863",
-          "element": "Indium"
+          "text": "1797",
+          "element": "Chromium"
         }
       ],
-      "correct": "1782",
+      "correct": "1970",
       "type": "discovery_year"
     },
     {
-      "question": "Who discovered Tellurium?",
+      "question": "Who discovered Dubnium?",
       "options": [
         {
-          "text": "Franz M\u00fcller von Reichenstein",
-          "element": "Tellurium"
+          "text": "G.T.Seaborg, J.W.Kennedy, E.M.McMillan, A.C.Wohl",
+          "element": "Plutonium"
         },
         {
           "text": "Known to the ancients.",
-          "element": "Arsenic"
+          "element": "Lead"
         },
         {
-          "text": "Carl Wilhelm Scheele",
-          "element": "Chlorine"
+          "text": "A. Ghiorso, et al",
+          "element": "Dubnium"
         },
         {
-          "text": "Ferdinand Reich, T. Richter",
-          "element": "Indium"
+          "text": "Louis Vauquelin",
+          "element": "Chromium"
         }
       ],
-      "correct": "Franz M\u00fcller von Reichenstein",
+      "correct": "A. Ghiorso, et al",
       "type": "discoverers"
     },
     {
-      "question": "What is the crustal abundance of Tellurium?",
+      "question": "What is the density of Dubnium?",
       "options": [
         {
-          "text": "145 mg/kg",
-          "element": "Chlorine"
+          "text": "29.3 g/cm\u00b3",
+          "element": "Dubnium"
         },
         {
-          "text": "1.8 mg/kg",
-          "element": "Arsenic"
+          "text": "11.3 g/cm\u00b3",
+          "element": "Lead"
         },
         {
-          "text": "0.25 mg/kg",
-          "element": "Indium"
+          "text": "7.15 g/cm\u00b3",
+          "element": "Chromium"
         },
         {
-          "text": "0.001 mg/kg",
-          "element": "Tellurium"
+          "text": "19.7 g/cm\u00b3",
+          "element": "Plutonium"
         }
       ],
-      "correct": "0.001 mg/kg",
-      "type": "abundance_crust"
-    },
-    {
-      "question": "What is the approximate price of Tellurium per kilogram?",
-      "options": [
-        {
-          "text": "$0.999/kg",
-          "element": "Arsenic"
-        },
-        {
-          "text": "$167/kg",
-          "element": "Indium"
-        },
-        {
-          "text": "$0.082/kg",
-          "element": "Chlorine"
-        },
-        {
-          "text": "$63.5/kg",
-          "element": "Tellurium"
-        }
-      ],
-      "correct": "$63.5/kg",
-      "type": "price_per_kg"
+      "correct": "29.3 g/cm\u00b3",
+      "type": "density"
     }
   ]
 }

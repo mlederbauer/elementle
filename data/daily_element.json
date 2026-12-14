@@ -1,77 +1,100 @@
 {
-  "date": "2026-12-13",
-  "element": "Dubnium",
-  "atomicNumber": 105,
-  "symbol": "Db",
+  "date": "2026-12-14",
+  "element": "Sulfur",
+  "atomicNumber": 16,
+  "symbol": "S",
   "quiz": [
     {
-      "question": "When was Dubnium first discovered?",
+      "question": "What is the geochemical class of Sulfur?",
       "options": [
         {
-          "text": "1970",
-          "element": "Dubnium"
+          "text": "major",
+          "element": "Silicon"
         },
         {
-          "text": "1940",
-          "element": "Plutonium"
+          "text": "semi-volatile",
+          "element": "Sulfur"
         },
         {
-          "text": "1952",
+          "text": "U/Th decay series",
+          "element": "Polonium"
+        },
+        {
+          "text": "rare earth & related",
+          "element": "Europium"
+        }
+      ],
+      "correct": "semi-volatile",
+      "type": "geochemical_class"
+    },
+    {
+      "question": "Who discovered Sulfur?",
+      "options": [
+        {
+          "text": "Pierre and Marie Curie",
+          "element": "Polonium"
+        },
+        {
+          "text": "Argonne, Los Alamos, U of Calif",
           "element": "Einsteinium"
         },
         {
-          "text": "1797",
-          "element": "Chromium"
-        }
-      ],
-      "correct": "1970",
-      "type": "discovery_year"
-    },
-    {
-      "question": "Who discovered Dubnium?",
-      "options": [
-        {
-          "text": "G.T.Seaborg, J.W.Kennedy, E.M.McMillan, A.C.Wohl",
-          "element": "Plutonium"
+          "text": "Eug\u00e8ne Demar\u00e7ay",
+          "element": "Europium"
         },
         {
           "text": "Known to the ancients.",
-          "element": "Lead"
-        },
-        {
-          "text": "A. Ghiorso, et al",
-          "element": "Dubnium"
-        },
-        {
-          "text": "Louis Vauquelin",
-          "element": "Chromium"
+          "element": "Sulfur"
         }
       ],
-      "correct": "A. Ghiorso, et al",
+      "correct": "Known to the ancients.",
       "type": "discoverers"
     },
     {
-      "question": "What is the density of Dubnium?",
+      "question": "What is the approximate price of Sulfur per kilogram?",
       "options": [
         {
-          "text": "29.3 g/cm\u00b3",
-          "element": "Dubnium"
+          "text": "$0.0926/kg",
+          "element": "Sulfur"
         },
         {
-          "text": "11.3 g/cm\u00b3",
-          "element": "Lead"
+          "text": "$1.7/kg",
+          "element": "Silicon"
         },
         {
-          "text": "7.15 g/cm\u00b3",
-          "element": "Chromium"
+          "text": "$49,200,000,000,000/kg",
+          "element": "Polonium"
         },
         {
-          "text": "19.7 g/cm\u00b3",
-          "element": "Plutonium"
+          "text": "$31.4/kg",
+          "element": "Europium"
         }
       ],
-      "correct": "29.3 g/cm\u00b3",
-      "type": "density"
+      "correct": "$0.0926/kg",
+      "type": "price_per_kg"
+    },
+    {
+      "question": "Which countries are the top producers of Sulfur?",
+      "options": [
+        {
+          "text": "1) Kazakhstan  2) Canada  3) Australia",
+          "element": "Uranium"
+        },
+        {
+          "text": "1) China  2) Russia  3) Malaysia",
+          "element": "Europium"
+        },
+        {
+          "text": "1) China  2) Mexico  3) Morocco",
+          "element": "Phosphorus"
+        },
+        {
+          "text": "1) China  2) USA  3) Canada",
+          "element": "Sulfur"
+        }
+      ],
+      "correct": "1) China  2) USA  3) Canada",
+      "type": "top_3_producers"
     }
   ]
 }

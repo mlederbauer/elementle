@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-14",
-  "element": "Sulfur",
-  "atomicNumber": 16,
-  "symbol": "S",
+  "date": "2026-12-15",
+  "element": "Titanium",
+  "atomicNumber": 22,
+  "symbol": "Ti",
   "quiz": [
     {
-      "question": "What is the geochemical class of Sulfur?",
+      "question": "When was Titanium first discovered?",
       "options": [
         {
-          "text": "major",
-          "element": "Silicon"
+          "text": "1669",
+          "element": "Phosphorus"
         },
         {
-          "text": "semi-volatile",
-          "element": "Sulfur"
+          "text": "1791",
+          "element": "Titanium"
         },
         {
-          "text": "U/Th decay series",
-          "element": "Polonium"
+          "text": "1944",
+          "element": "Curium"
         },
         {
-          "text": "rare earth & related",
-          "element": "Europium"
+          "text": "1898",
+          "element": "Neon"
         }
       ],
-      "correct": "semi-volatile",
-      "type": "geochemical_class"
+      "correct": "1791",
+      "type": "discovery_year"
     },
     {
-      "question": "Who discovered Sulfur?",
+      "question": "Which countries are the top producers of Titanium?",
       "options": [
-        {
-          "text": "Pierre and Marie Curie",
-          "element": "Polonium"
-        },
-        {
-          "text": "Argonne, Los Alamos, U of Calif",
-          "element": "Einsteinium"
-        },
-        {
-          "text": "Eug\u00e8ne Demar\u00e7ay",
-          "element": "Europium"
-        },
-        {
-          "text": "Known to the ancients.",
-          "element": "Sulfur"
-        }
-      ],
-      "correct": "Known to the ancients.",
-      "type": "discoverers"
-    },
-    {
-      "question": "What is the approximate price of Sulfur per kilogram?",
-      "options": [
-        {
-          "text": "$0.0926/kg",
-          "element": "Sulfur"
-        },
-        {
-          "text": "$1.7/kg",
-          "element": "Silicon"
-        },
-        {
-          "text": "$49,200,000,000,000/kg",
-          "element": "Polonium"
-        },
-        {
-          "text": "$31.4/kg",
-          "element": "Europium"
-        }
-      ],
-      "correct": "$0.0926/kg",
-      "type": "price_per_kg"
-    },
-    {
-      "question": "Which countries are the top producers of Sulfur?",
-      "options": [
-        {
-          "text": "1) Kazakhstan  2) Canada  3) Australia",
-          "element": "Uranium"
-        },
         {
           "text": "1) China  2) Russia  3) Malaysia",
-          "element": "Europium"
+          "element": "Terbium"
+        },
+        {
+          "text": "1) Mexico  2) Peru  3) China",
+          "element": "Silver"
+        },
+        {
+          "text": "1) Canada  2) Australia  3) South Africa",
+          "element": "Titanium"
         },
         {
           "text": "1) China  2) Mexico  3) Morocco",
           "element": "Phosphorus"
-        },
-        {
-          "text": "1) China  2) USA  3) Canada",
-          "element": "Sulfur"
         }
       ],
-      "correct": "1) China  2) USA  3) Canada",
+      "correct": "1) Canada  2) Australia  3) South Africa",
       "type": "top_3_producers"
+    },
+    {
+      "question": "What is the approximate price of Titanium per kilogram?",
+      "options": [
+        {
+          "text": "$240/kg",
+          "element": "Neon"
+        },
+        {
+          "text": "$185,000,000/kg",
+          "element": "Curium"
+        },
+        {
+          "text": "$2.69/kg",
+          "element": "Phosphorus"
+        },
+        {
+          "text": "$11.1/kg",
+          "element": "Titanium"
+        }
+      ],
+      "correct": "$11.1/kg",
+      "type": "price_per_kg"
+    },
+    {
+      "question": "What is the geochemical class of Titanium?",
+      "options": [
+        {
+          "text": "semi-volatile",
+          "element": "Arsenic"
+        },
+        {
+          "text": "first series transition metal",
+          "element": "Titanium"
+        },
+        {
+          "text": "volatile",
+          "element": "Neon"
+        },
+        {
+          "text": "rare earth & related",
+          "element": "Terbium"
+        }
+      ],
+      "correct": "first series transition metal",
+      "type": "geochemical_class"
     }
   ]
 }

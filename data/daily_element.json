@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-15",
-  "element": "Titanium",
-  "atomicNumber": 22,
-  "symbol": "Ti",
+  "date": "2026-12-16",
+  "element": "Beryllium",
+  "atomicNumber": 4,
+  "symbol": "Be",
   "quiz": [
     {
-      "question": "When was Titanium first discovered?",
+      "question": "What is the approximate price of Beryllium per kilogram?",
       "options": [
         {
-          "text": "1669",
-          "element": "Phosphorus"
+          "text": "$40.1/kg",
+          "element": "Molybdenum"
         },
         {
-          "text": "1791",
-          "element": "Titanium"
+          "text": "$290/kg",
+          "element": "Krypton"
         },
         {
-          "text": "1944",
-          "element": "Curium"
+          "text": "$857/kg",
+          "element": "Beryllium"
         },
         {
-          "text": "1898",
-          "element": "Neon"
+          "text": "$460,000/kg",
+          "element": "Promethium"
         }
       ],
-      "correct": "1791",
-      "type": "discovery_year"
-    },
-    {
-      "question": "Which countries are the top producers of Titanium?",
-      "options": [
-        {
-          "text": "1) China  2) Russia  3) Malaysia",
-          "element": "Terbium"
-        },
-        {
-          "text": "1) Mexico  2) Peru  3) China",
-          "element": "Silver"
-        },
-        {
-          "text": "1) Canada  2) Australia  3) South Africa",
-          "element": "Titanium"
-        },
-        {
-          "text": "1) China  2) Mexico  3) Morocco",
-          "element": "Phosphorus"
-        }
-      ],
-      "correct": "1) Canada  2) Australia  3) South Africa",
-      "type": "top_3_producers"
-    },
-    {
-      "question": "What is the approximate price of Titanium per kilogram?",
-      "options": [
-        {
-          "text": "$240/kg",
-          "element": "Neon"
-        },
-        {
-          "text": "$185,000,000/kg",
-          "element": "Curium"
-        },
-        {
-          "text": "$2.69/kg",
-          "element": "Phosphorus"
-        },
-        {
-          "text": "$11.1/kg",
-          "element": "Titanium"
-        }
-      ],
-      "correct": "$11.1/kg",
+      "correct": "$857/kg",
       "type": "price_per_kg"
     },
     {
-      "question": "What is the geochemical class of Titanium?",
+      "question": "Which countries are the top producers of Beryllium?",
       "options": [
         {
-          "text": "semi-volatile",
-          "element": "Arsenic"
+          "text": "1) USA  2) China  3) Mozambique",
+          "element": "Beryllium"
         },
         {
-          "text": "first series transition metal",
-          "element": "Titanium"
+          "text": "1) Brazil  2) Canada",
+          "element": "Niobium"
         },
         {
-          "text": "volatile",
-          "element": "Neon"
+          "text": "1) China  2) Russia  3) Malaysia",
+          "element": "Praseodymium"
         },
         {
-          "text": "rare earth & related",
-          "element": "Terbium"
+          "text": "1) China  2) USA  3) Chile",
+          "element": "Molybdenum"
         }
       ],
-      "correct": "first series transition metal",
-      "type": "geochemical_class"
+      "correct": "1) USA  2) China  3) Mozambique",
+      "type": "top_3_producers"
+    },
+    {
+      "question": "When was Beryllium first discovered?",
+      "options": [
+        {
+          "text": "1945",
+          "element": "Promethium"
+        },
+        {
+          "text": "1798",
+          "element": "Beryllium"
+        },
+        {
+          "text": "1898",
+          "element": "Krypton"
+        },
+        {
+          "text": "1778",
+          "element": "Molybdenum"
+        }
+      ],
+      "correct": "1798",
+      "type": "discovery_year"
+    },
+    {
+      "question": "What is the crustal abundance of Beryllium?",
+      "options": [
+        {
+          "text": "2.8 mg/kg",
+          "element": "Beryllium"
+        },
+        {
+          "text": "9.2 mg/kg",
+          "element": "Praseodymium"
+        },
+        {
+          "text": "1.2 mg/kg",
+          "element": "Molybdenum"
+        },
+        {
+          "text": "0.0001 mg/kg",
+          "element": "Krypton"
+        }
+      ],
+      "correct": "2.8 mg/kg",
+      "type": "abundance_crust"
     }
   ]
 }

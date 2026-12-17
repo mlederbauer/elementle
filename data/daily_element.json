@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-16",
-  "element": "Beryllium",
-  "atomicNumber": 4,
-  "symbol": "Be",
+  "date": "2026-12-17",
+  "element": "Silicon",
+  "atomicNumber": 14,
+  "symbol": "Si",
   "quiz": [
     {
-      "question": "What is the approximate price of Beryllium per kilogram?",
+      "question": "Who discovered Silicon?",
       "options": [
         {
-          "text": "$40.1/kg",
-          "element": "Molybdenum"
+          "text": "J\u00f6ns Berzelius",
+          "element": "Silicon"
         },
         {
-          "text": "$290/kg",
-          "element": "Krypton"
+          "text": "Johann Gadolin",
+          "element": "Yttrium"
         },
         {
-          "text": "$857/kg",
-          "element": "Beryllium"
+          "text": "Paul \u00c9mile Lecoq de Boisbaudran",
+          "element": "Samarium"
         },
         {
-          "text": "$460,000/kg",
-          "element": "Promethium"
+          "text": "Hennig Brand",
+          "element": "Phosphorus"
         }
       ],
-      "correct": "$857/kg",
-      "type": "price_per_kg"
+      "correct": "J\u00f6ns Berzelius",
+      "type": "discoverers"
     },
     {
-      "question": "Which countries are the top producers of Beryllium?",
+      "question": "When was Silicon first discovered?",
       "options": [
         {
-          "text": "1) USA  2) China  3) Mozambique",
-          "element": "Beryllium"
+          "text": "1789",
+          "element": "Yttrium"
         },
         {
-          "text": "1) Brazil  2) Canada",
-          "element": "Niobium"
+          "text": "1879",
+          "element": "Samarium"
         },
         {
-          "text": "1) China  2) Russia  3) Malaysia",
-          "element": "Praseodymium"
+          "text": "1669",
+          "element": "Phosphorus"
         },
         {
-          "text": "1) China  2) USA  3) Chile",
-          "element": "Molybdenum"
+          "text": "1824",
+          "element": "Silicon"
         }
       ],
-      "correct": "1) USA  2) China  3) Mozambique",
-      "type": "top_3_producers"
-    },
-    {
-      "question": "When was Beryllium first discovered?",
-      "options": [
-        {
-          "text": "1945",
-          "element": "Promethium"
-        },
-        {
-          "text": "1798",
-          "element": "Beryllium"
-        },
-        {
-          "text": "1898",
-          "element": "Krypton"
-        },
-        {
-          "text": "1778",
-          "element": "Molybdenum"
-        }
-      ],
-      "correct": "1798",
+      "correct": "1824",
       "type": "discovery_year"
     },
     {
-      "question": "What is the crustal abundance of Beryllium?",
+      "question": "What is the crustal abundance of Silicon?",
       "options": [
         {
-          "text": "2.8 mg/kg",
-          "element": "Beryllium"
+          "text": "33 mg/kg",
+          "element": "Yttrium"
         },
         {
-          "text": "9.2 mg/kg",
-          "element": "Praseodymium"
+          "text": "7.05 mg/kg",
+          "element": "Samarium"
         },
         {
-          "text": "1.2 mg/kg",
-          "element": "Molybdenum"
+          "text": "1,050 mg/kg",
+          "element": "Phosphorus"
         },
         {
-          "text": "0.0001 mg/kg",
-          "element": "Krypton"
+          "text": "282,000 mg/kg",
+          "element": "Silicon"
         }
       ],
-      "correct": "2.8 mg/kg",
+      "correct": "282,000 mg/kg",
       "type": "abundance_crust"
+    },
+    {
+      "question": "What is the approximate price of Silicon per kilogram?",
+      "options": [
+        {
+          "text": "$1.7/kg",
+          "element": "Silicon"
+        },
+        {
+          "text": "$2.69/kg",
+          "element": "Phosphorus"
+        },
+        {
+          "text": "$13.9/kg",
+          "element": "Samarium"
+        },
+        {
+          "text": "$31/kg",
+          "element": "Yttrium"
+        }
+      ],
+      "correct": "$1.7/kg",
+      "type": "price_per_kg"
     }
   ]
 }

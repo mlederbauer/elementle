@@ -1,99 +1,99 @@
 {
-  "date": "2026-12-17",
-  "element": "Silicon",
-  "atomicNumber": 14,
-  "symbol": "Si",
+  "date": "2026-12-18",
+  "element": "Indium",
+  "atomicNumber": 49,
+  "symbol": "In",
   "quiz": [
     {
-      "question": "Who discovered Silicon?",
+      "question": "When was Indium first discovered?",
       "options": [
         {
-          "text": "J\u00f6ns Berzelius",
-          "element": "Silicon"
+          "text": "2000",
+          "element": "Livermorium"
         },
         {
-          "text": "Johann Gadolin",
-          "element": "Yttrium"
+          "text": "1863",
+          "element": "Indium"
         },
         {
-          "text": "Paul \u00c9mile Lecoq de Boisbaudran",
-          "element": "Samarium"
+          "text": "1878",
+          "element": "Ytterbium"
         },
         {
-          "text": "Hennig Brand",
-          "element": "Phosphorus"
+          "text": "1994",
+          "element": "Roentgenium"
         }
       ],
-      "correct": "J\u00f6ns Berzelius",
-      "type": "discoverers"
-    },
-    {
-      "question": "When was Silicon first discovered?",
-      "options": [
-        {
-          "text": "1789",
-          "element": "Yttrium"
-        },
-        {
-          "text": "1879",
-          "element": "Samarium"
-        },
-        {
-          "text": "1669",
-          "element": "Phosphorus"
-        },
-        {
-          "text": "1824",
-          "element": "Silicon"
-        }
-      ],
-      "correct": "1824",
+      "correct": "1863",
       "type": "discovery_year"
     },
     {
-      "question": "What is the crustal abundance of Silicon?",
+      "question": "Who discovered Indium?",
       "options": [
         {
-          "text": "33 mg/kg",
-          "element": "Yttrium"
+          "text": "Jean de Marignac",
+          "element": "Ytterbium"
         },
         {
-          "text": "7.05 mg/kg",
-          "element": "Samarium"
+          "text": "Lawrence Livermore National Laboratory",
+          "element": "Livermorium"
         },
         {
-          "text": "1,050 mg/kg",
-          "element": "Phosphorus"
+          "text": "Ferdinand Reich, T. Richter",
+          "element": "Indium"
         },
         {
-          "text": "282,000 mg/kg",
-          "element": "Silicon"
+          "text": "Heavy Ion Research Laboratory (HIRL)",
+          "element": "Roentgenium"
         }
       ],
-      "correct": "282,000 mg/kg",
-      "type": "abundance_crust"
+      "correct": "Ferdinand Reich, T. Richter",
+      "type": "discoverers"
     },
     {
-      "question": "What is the approximate price of Silicon per kilogram?",
+      "question": "Which countries are the top producers of Indium?",
       "options": [
         {
-          "text": "$1.7/kg",
-          "element": "Silicon"
+          "text": "1) China  2) Australia  3) USA",
+          "element": "Gold"
         },
         {
-          "text": "$2.69/kg",
-          "element": "Phosphorus"
+          "text": "1) China  2) Republic of Korea  3) Japan",
+          "element": "Indium"
         },
         {
-          "text": "$13.9/kg",
-          "element": "Samarium"
+          "text": "1) China  2) Russia  3) Malaysia",
+          "element": "Ytterbium"
         },
         {
-          "text": "$31/kg",
-          "element": "Yttrium"
+          "text": "1) Turkey  2) USA  3) Chile",
+          "element": "Boron"
         }
       ],
-      "correct": "$1.7/kg",
+      "correct": "1) China  2) Republic of Korea  3) Japan",
+      "type": "top_3_producers"
+    },
+    {
+      "question": "What is the approximate price of Indium per kilogram?",
+      "options": [
+        {
+          "text": "$75,400/kg",
+          "element": "Gold"
+        },
+        {
+          "text": "$3.68/kg",
+          "element": "Boron"
+        },
+        {
+          "text": "$167/kg",
+          "element": "Indium"
+        },
+        {
+          "text": "$17.1/kg",
+          "element": "Ytterbium"
+        }
+      ],
+      "correct": "$167/kg",
       "type": "price_per_kg"
     }
   ]

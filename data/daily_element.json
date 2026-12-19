@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-18",
-  "element": "Indium",
-  "atomicNumber": 49,
-  "symbol": "In",
+  "date": "2026-12-19",
+  "element": "Uranium",
+  "atomicNumber": 92,
+  "symbol": "U",
   "quiz": [
     {
-      "question": "When was Indium first discovered?",
+      "question": "What is the geochemical class of Uranium?",
       "options": [
         {
-          "text": "2000",
-          "element": "Livermorium"
+          "text": "first series transition metal",
+          "element": "Chromium"
         },
         {
-          "text": "1863",
-          "element": "Indium"
+          "text": "rare earth & related",
+          "element": "Uranium"
         },
         {
-          "text": "1878",
-          "element": "Ytterbium"
+          "text": "U/Th decay series",
+          "element": "Protactinium"
         },
         {
-          "text": "1994",
-          "element": "Roentgenium"
+          "text": "major",
+          "element": "Oxygen"
         }
       ],
-      "correct": "1863",
-      "type": "discovery_year"
+      "correct": "rare earth & related",
+      "type": "geochemical_class"
     },
     {
-      "question": "Who discovered Indium?",
+      "question": "What is the approximate price of Uranium per kilogram?",
       "options": [
         {
-          "text": "Jean de Marignac",
-          "element": "Ytterbium"
+          "text": "$35.3/kg",
+          "element": "Tungsten"
         },
         {
-          "text": "Lawrence Livermore National Laboratory",
-          "element": "Livermorium"
-        },
-        {
-          "text": "Ferdinand Reich, T. Richter",
-          "element": "Indium"
-        },
-        {
-          "text": "Heavy Ion Research Laboratory (HIRL)",
-          "element": "Roentgenium"
-        }
-      ],
-      "correct": "Ferdinand Reich, T. Richter",
-      "type": "discoverers"
-    },
-    {
-      "question": "Which countries are the top producers of Indium?",
-      "options": [
-        {
-          "text": "1) China  2) Australia  3) USA",
-          "element": "Gold"
-        },
-        {
-          "text": "1) China  2) Republic of Korea  3) Japan",
-          "element": "Indium"
-        },
-        {
-          "text": "1) China  2) Russia  3) Malaysia",
-          "element": "Ytterbium"
-        },
-        {
-          "text": "1) Turkey  2) USA  3) Chile",
-          "element": "Boron"
-        }
-      ],
-      "correct": "1) China  2) Republic of Korea  3) Japan",
-      "type": "top_3_producers"
-    },
-    {
-      "question": "What is the approximate price of Indium per kilogram?",
-      "options": [
-        {
-          "text": "$75,400/kg",
-          "element": "Gold"
-        },
-        {
-          "text": "$3.68/kg",
-          "element": "Boron"
+          "text": "$101/kg",
+          "element": "Uranium"
         },
         {
           "text": "$167/kg",
           "element": "Indium"
         },
         {
-          "text": "$17.1/kg",
-          "element": "Ytterbium"
+          "text": "$30.2/kg",
+          "element": "Mercury"
         }
       ],
-      "correct": "$167/kg",
+      "correct": "$101/kg",
       "type": "price_per_kg"
+    },
+    {
+      "question": "What is the crustal abundance of Uranium?",
+      "options": [
+        {
+          "text": "2.7 mg/kg",
+          "element": "Uranium"
+        },
+        {
+          "text": "0.085 mg/kg",
+          "element": "Mercury"
+        },
+        {
+          "text": "1.25 mg/kg",
+          "element": "Tungsten"
+        },
+        {
+          "text": "0.25 mg/kg",
+          "element": "Indium"
+        }
+      ],
+      "correct": "2.7 mg/kg",
+      "type": "abundance_crust"
+    },
+    {
+      "question": "Which countries are the top producers of Uranium?",
+      "options": [
+        {
+          "text": "1) Kazakhstan  2) Canada  3) Australia",
+          "element": "Uranium"
+        },
+        {
+          "text": "1) China  2) Republic of Korea  3) Japan",
+          "element": "Indium"
+        },
+        {
+          "text": "1) China  2) Kyrgzstan  3) Chile",
+          "element": "Mercury"
+        },
+        {
+          "text": "1) China  2) Russia  3) Bolivia",
+          "element": "Tungsten"
+        }
+      ],
+      "correct": "1) Kazakhstan  2) Canada  3) Australia",
+      "type": "top_3_producers"
     }
   ]
 }

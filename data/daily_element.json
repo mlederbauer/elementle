@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-19",
-  "element": "Uranium",
-  "atomicNumber": 92,
-  "symbol": "U",
+  "date": "2026-12-20",
+  "element": "Hydrogen",
+  "atomicNumber": 1,
+  "symbol": "H",
   "quiz": [
     {
-      "question": "What is the geochemical class of Uranium?",
+      "question": "When was Hydrogen first discovered?",
       "options": [
         {
-          "text": "first series transition metal",
-          "element": "Chromium"
+          "text": "2003",
+          "element": "Moscovium"
         },
         {
-          "text": "rare earth & related",
-          "element": "Uranium"
+          "text": "1895",
+          "element": "Helium"
         },
         {
-          "text": "U/Th decay series",
-          "element": "Protactinium"
+          "text": "1766",
+          "element": "Hydrogen"
         },
         {
-          "text": "major",
-          "element": "Oxygen"
+          "text": "1802",
+          "element": "Tantalum"
         }
       ],
-      "correct": "rare earth & related",
-      "type": "geochemical_class"
+      "correct": "1766",
+      "type": "discovery_year"
     },
     {
-      "question": "What is the approximate price of Uranium per kilogram?",
+      "question": "What is the crustal abundance of Hydrogen?",
       "options": [
         {
-          "text": "$35.3/kg",
-          "element": "Tungsten"
+          "text": "6.2 mg/kg",
+          "element": "Gadolinium"
         },
         {
-          "text": "$101/kg",
-          "element": "Uranium"
+          "text": "2 mg/kg",
+          "element": "Tantalum"
         },
         {
-          "text": "$167/kg",
-          "element": "Indium"
+          "text": "1,400 mg/kg",
+          "element": "Hydrogen"
         },
         {
-          "text": "$30.2/kg",
-          "element": "Mercury"
+          "text": "0.008 mg/kg",
+          "element": "Helium"
         }
       ],
-      "correct": "$101/kg",
-      "type": "price_per_kg"
-    },
-    {
-      "question": "What is the crustal abundance of Uranium?",
-      "options": [
-        {
-          "text": "2.7 mg/kg",
-          "element": "Uranium"
-        },
-        {
-          "text": "0.085 mg/kg",
-          "element": "Mercury"
-        },
-        {
-          "text": "1.25 mg/kg",
-          "element": "Tungsten"
-        },
-        {
-          "text": "0.25 mg/kg",
-          "element": "Indium"
-        }
-      ],
-      "correct": "2.7 mg/kg",
+      "correct": "1,400 mg/kg",
       "type": "abundance_crust"
     },
     {
-      "question": "Which countries are the top producers of Uranium?",
+      "question": "What is the geochemical class of Hydrogen?",
       "options": [
         {
-          "text": "1) Kazakhstan  2) Canada  3) Australia",
-          "element": "Uranium"
+          "text": "rare earth & related",
+          "element": "Gadolinium"
         },
         {
-          "text": "1) China  2) Republic of Korea  3) Japan",
-          "element": "Indium"
+          "text": "high field strength",
+          "element": "Tantalum"
         },
         {
-          "text": "1) China  2) Kyrgzstan  3) Chile",
-          "element": "Mercury"
+          "text": "volatile",
+          "element": "Hydrogen"
         },
         {
-          "text": "1) China  2) Russia  3) Bolivia",
-          "element": "Tungsten"
+          "text": "noble metal",
+          "element": "Ruthenium"
         }
       ],
-      "correct": "1) Kazakhstan  2) Canada  3) Australia",
-      "type": "top_3_producers"
+      "correct": "volatile",
+      "type": "geochemical_class"
+    },
+    {
+      "question": "Who discovered Hydrogen?",
+      "options": [
+        {
+          "text": "Sir William Ramsey, Nils Langet, P.T.Cleve",
+          "element": "Helium"
+        },
+        {
+          "text": "Henry Cavendish",
+          "element": "Hydrogen"
+        },
+        {
+          "text": "Anders Ekeberg",
+          "element": "Tantalum"
+        },
+        {
+          "text": "Joint Institute for Nuclear Research",
+          "element": "Moscovium"
+        }
+      ],
+      "correct": "Henry Cavendish",
+      "type": "discoverers"
     }
   ]
 }

@@ -1,99 +1,99 @@
 {
-  "date": "2026-12-21",
-  "element": "Bromine",
-  "atomicNumber": 35,
-  "symbol": "Br",
+  "date": "2026-12-22",
+  "element": "Tantalum",
+  "atomicNumber": 73,
+  "symbol": "Ta",
   "quiz": [
     {
-      "question": "Which countries are the top producers of Bromine?",
+      "question": "What is the approximate price of Tantalum per kilogram?",
       "options": [
         {
-          "text": "1) USA  2) China  3) Israel",
-          "element": "Bromine"
+          "text": "$2.32/kg",
+          "element": "Magnesium"
         },
         {
-          "text": "1) USA  2) Algeria  3) Russia",
-          "element": "Helium"
+          "text": "$728,000/kg",
+          "element": "Americium"
         },
         {
-          "text": "1) Australia  2) Brazil  3) China",
-          "element": "Aluminum"
+          "text": "$298/kg",
+          "element": "Tantalum"
         },
         {
-          "text": "1) China  2) India  3) USA",
-          "element": "Chlorine"
+          "text": "$40.1/kg",
+          "element": "Molybdenum"
         }
       ],
-      "correct": "1) USA  2) China  3) Israel",
-      "type": "top_3_producers"
+      "correct": "$298/kg",
+      "type": "price_per_kg"
     },
     {
-      "question": "Who discovered Bromine?",
+      "question": "Who discovered Tantalum?",
       "options": [
         {
-          "text": "Argonne, Los Alamos, U of Calif",
-          "element": "Fermium"
+          "text": "Anders Ekeberg",
+          "element": "Tantalum"
         },
         {
-          "text": "Sir William Ramsey, Nils Langet, P.T.Cleve",
-          "element": "Helium"
+          "text": "G.T.Seaborg, R.A.James, L.O.Morgan, A.Ghiorso",
+          "element": "Americium"
         },
         {
-          "text": "Sir William Ramsey, M.W. Travers",
-          "element": "Neon"
+          "text": "Carl Wilhelm Scheele",
+          "element": "Molybdenum"
         },
         {
-          "text": "Antoine J. Balard",
-          "element": "Bromine"
+          "text": "Sir Humphrey Davy",
+          "element": "Magnesium"
         }
       ],
-      "correct": "Antoine J. Balard",
+      "correct": "Anders Ekeberg",
       "type": "discoverers"
     },
     {
-      "question": "What is the crustal abundance of Bromine?",
+      "question": "What is the crustal abundance of Tantalum?",
       "options": [
         {
-          "text": "2.4 mg/kg",
-          "element": "Bromine"
+          "text": "0.075 mg/kg",
+          "element": "Silver"
         },
         {
-          "text": "0.008 mg/kg",
-          "element": "Helium"
+          "text": "1.2 mg/kg",
+          "element": "Molybdenum"
         },
         {
-          "text": "0.005 mg/kg",
-          "element": "Neon"
+          "text": "2 mg/kg",
+          "element": "Tantalum"
         },
         {
-          "text": "82,300 mg/kg",
-          "element": "Aluminum"
+          "text": "23,300 mg/kg",
+          "element": "Magnesium"
         }
       ],
-      "correct": "2.4 mg/kg",
+      "correct": "2 mg/kg",
       "type": "abundance_crust"
     },
     {
-      "question": "What is the geochemical class of Bromine?",
+      "question": "What is the geochemical class of Tantalum?",
       "options": [
         {
-          "text": "semi-volatile",
-          "element": "Bromine"
-        },
-        {
-          "text": "volatile",
-          "element": "Neon"
-        },
-        {
           "text": "major",
-          "element": "Aluminum"
+          "element": "Magnesium"
         },
         {
           "text": "first series transition metal",
-          "element": "Chromium"
+          "element": "Manganese"
+        },
+        {
+          "text": "high field strength",
+          "element": "Tantalum"
+        },
+        {
+          "text": "alkaline earth metal",
+          "element": "Barium"
         }
       ],
-      "correct": "semi-volatile",
+      "correct": "high field strength",
       "type": "geochemical_class"
     }
   ]

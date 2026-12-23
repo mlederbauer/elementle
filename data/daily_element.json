@@ -1,100 +1,77 @@
 {
-  "date": "2026-12-22",
-  "element": "Tantalum",
-  "atomicNumber": 73,
-  "symbol": "Ta",
+  "date": "2026-12-23",
+  "element": "Meitnerium",
+  "atomicNumber": 109,
+  "symbol": "Mt",
   "quiz": [
     {
-      "question": "What is the approximate price of Tantalum per kilogram?",
+      "question": "Who discovered Meitnerium?",
       "options": [
         {
-          "text": "$2.32/kg",
-          "element": "Magnesium"
-        },
-        {
-          "text": "$728,000/kg",
-          "element": "Americium"
-        },
-        {
-          "text": "$298/kg",
-          "element": "Tantalum"
-        },
-        {
-          "text": "$40.1/kg",
-          "element": "Molybdenum"
-        }
-      ],
-      "correct": "$298/kg",
-      "type": "price_per_kg"
-    },
-    {
-      "question": "Who discovered Tantalum?",
-      "options": [
-        {
-          "text": "Anders Ekeberg",
-          "element": "Tantalum"
-        },
-        {
-          "text": "G.T.Seaborg, R.A.James, L.O.Morgan, A.Ghiorso",
-          "element": "Americium"
-        },
-        {
-          "text": "Carl Wilhelm Scheele",
-          "element": "Molybdenum"
+          "text": "Carl Mosander",
+          "element": "Terbium"
         },
         {
           "text": "Sir Humphrey Davy",
-          "element": "Magnesium"
+          "element": "Potassium"
+        },
+        {
+          "text": "Lars Nilson",
+          "element": "Scandium"
+        },
+        {
+          "text": "Heavy Ion Research Laboratory (HIRL)",
+          "element": "Meitnerium"
         }
       ],
-      "correct": "Anders Ekeberg",
+      "correct": "Heavy Ion Research Laboratory (HIRL)",
       "type": "discoverers"
     },
     {
-      "question": "What is the crustal abundance of Tantalum?",
+      "question": "When was Meitnerium first discovered?",
       "options": [
         {
-          "text": "0.075 mg/kg",
-          "element": "Silver"
+          "text": "1879",
+          "element": "Scandium"
         },
         {
-          "text": "1.2 mg/kg",
-          "element": "Molybdenum"
+          "text": "1982",
+          "element": "Meitnerium"
         },
         {
-          "text": "2 mg/kg",
-          "element": "Tantalum"
+          "text": "1807",
+          "element": "Potassium"
         },
         {
-          "text": "23,300 mg/kg",
-          "element": "Magnesium"
+          "text": "1843",
+          "element": "Terbium"
         }
       ],
-      "correct": "2 mg/kg",
-      "type": "abundance_crust"
+      "correct": "1982",
+      "type": "discovery_year"
     },
     {
-      "question": "What is the geochemical class of Tantalum?",
+      "question": "What is the density of Meitnerium?",
       "options": [
         {
-          "text": "major",
-          "element": "Magnesium"
+          "text": "37.4 g/cm\u00b3",
+          "element": "Meitnerium"
         },
         {
-          "text": "first series transition metal",
-          "element": "Manganese"
+          "text": "0.97 g/cm\u00b3",
+          "element": "Sodium"
         },
         {
-          "text": "high field strength",
-          "element": "Tantalum"
+          "text": "2.99 g/cm\u00b3",
+          "element": "Scandium"
         },
         {
-          "text": "alkaline earth metal",
-          "element": "Barium"
+          "text": "0.89 g/cm\u00b3",
+          "element": "Potassium"
         }
       ],
-      "correct": "high field strength",
-      "type": "geochemical_class"
+      "correct": "37.4 g/cm\u00b3",
+      "type": "density"
     }
   ]
 }

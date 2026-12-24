@@ -1,77 +1,100 @@
 {
-  "date": "2026-12-23",
-  "element": "Meitnerium",
-  "atomicNumber": 109,
-  "symbol": "Mt",
+  "date": "2026-12-24",
+  "element": "Holmium",
+  "atomicNumber": 67,
+  "symbol": "Ho",
   "quiz": [
     {
-      "question": "Who discovered Meitnerium?",
+      "question": "Who discovered Holmium?",
       "options": [
         {
-          "text": "Carl Mosander",
-          "element": "Terbium"
-        },
-        {
           "text": "Sir Humphrey Davy",
-          "element": "Potassium"
+          "element": "Magnesium"
         },
         {
-          "text": "Lars Nilson",
-          "element": "Scandium"
+          "text": "J.L. Soret",
+          "element": "Holmium"
         },
         {
-          "text": "Heavy Ion Research Laboratory (HIRL)",
-          "element": "Meitnerium"
+          "text": "Nobel Institute for Physics",
+          "element": "Nobelium"
+        },
+        {
+          "text": "Known to the ancients.",
+          "element": "Silver"
         }
       ],
-      "correct": "Heavy Ion Research Laboratory (HIRL)",
+      "correct": "J.L. Soret",
       "type": "discoverers"
     },
     {
-      "question": "When was Meitnerium first discovered?",
+      "question": "What is the geochemical class of Holmium?",
       "options": [
         {
-          "text": "1879",
-          "element": "Scandium"
+          "text": "major",
+          "element": "Magnesium"
         },
         {
-          "text": "1982",
-          "element": "Meitnerium"
+          "text": "volatile",
+          "element": "Krypton"
         },
         {
-          "text": "1807",
-          "element": "Potassium"
+          "text": "first series transition metal",
+          "element": "Chromium"
         },
         {
-          "text": "1843",
-          "element": "Terbium"
+          "text": "rare earth & related",
+          "element": "Holmium"
         }
       ],
-      "correct": "1982",
+      "correct": "rare earth & related",
+      "type": "geochemical_class"
+    },
+    {
+      "question": "When was Holmium first discovered?",
+      "options": [
+        {
+          "text": "1998",
+          "element": "Flerovium"
+        },
+        {
+          "text": "1878",
+          "element": "Holmium"
+        },
+        {
+          "text": "1808",
+          "element": "Magnesium"
+        },
+        {
+          "text": "1957",
+          "element": "Nobelium"
+        }
+      ],
+      "correct": "1878",
       "type": "discovery_year"
     },
     {
-      "question": "What is the density of Meitnerium?",
+      "question": "What is the approximate price of Holmium per kilogram?",
       "options": [
         {
-          "text": "37.4 g/cm\u00b3",
-          "element": "Meitnerium"
+          "text": "$9.4/kg",
+          "element": "Chromium"
         },
         {
-          "text": "0.97 g/cm\u00b3",
-          "element": "Sodium"
+          "text": "$521/kg",
+          "element": "Silver"
         },
         {
-          "text": "2.99 g/cm\u00b3",
-          "element": "Scandium"
+          "text": "$2.32/kg",
+          "element": "Magnesium"
         },
         {
-          "text": "0.89 g/cm\u00b3",
-          "element": "Potassium"
+          "text": "$57.1/kg",
+          "element": "Holmium"
         }
       ],
-      "correct": "37.4 g/cm\u00b3",
-      "type": "density"
+      "correct": "$57.1/kg",
+      "type": "price_per_kg"
     }
   ]
 }

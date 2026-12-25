@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-24",
-  "element": "Holmium",
-  "atomicNumber": 67,
-  "symbol": "Ho",
+  "date": "2026-12-25",
+  "element": "Vanadium",
+  "atomicNumber": 23,
+  "symbol": "V",
   "quiz": [
     {
-      "question": "Who discovered Holmium?",
+      "question": "Who discovered Vanadium?",
       "options": [
         {
-          "text": "Sir Humphrey Davy",
-          "element": "Magnesium"
-        },
-        {
-          "text": "J.L. Soret",
-          "element": "Holmium"
-        },
-        {
-          "text": "Nobel Institute for Physics",
-          "element": "Nobelium"
-        },
-        {
           "text": "Known to the ancients.",
-          "element": "Silver"
+          "element": "Lead"
+        },
+        {
+          "text": "Martin Klaproth",
+          "element": "Zirconium"
+        },
+        {
+          "text": "Nils Sefstr\u00f6m",
+          "element": "Vanadium"
+        },
+        {
+          "text": "Heavy Ion Research Laboratory (HIRL)",
+          "element": "Meitnerium"
         }
       ],
-      "correct": "J.L. Soret",
+      "correct": "Nils Sefstr\u00f6m",
       "type": "discoverers"
     },
     {
-      "question": "What is the geochemical class of Holmium?",
+      "question": "What is the crustal abundance of Vanadium?",
       "options": [
         {
-          "text": "major",
-          "element": "Magnesium"
+          "text": "120 mg/kg",
+          "element": "Vanadium"
         },
         {
-          "text": "volatile",
-          "element": "Krypton"
+          "text": "14 mg/kg",
+          "element": "Lead"
+        },
+        {
+          "text": "165 mg/kg",
+          "element": "Zirconium"
+        },
+        {
+          "text": "425 mg/kg",
+          "element": "Barium"
+        }
+      ],
+      "correct": "120 mg/kg",
+      "type": "abundance_crust"
+    },
+    {
+      "question": "What is the approximate price of Vanadium per kilogram?",
+      "options": [
+        {
+          "text": "$2/kg",
+          "element": "Lead"
+        },
+        {
+          "text": "$357/kg",
+          "element": "Vanadium"
+        },
+        {
+          "text": "$0.246/kg",
+          "element": "Barium"
+        },
+        {
+          "text": "$35.7/kg",
+          "element": "Zirconium"
+        }
+      ],
+      "correct": "$357/kg",
+      "type": "price_per_kg"
+    },
+    {
+      "question": "What is the geochemical class of Vanadium?",
+      "options": [
+        {
+          "text": "alkaline earth metal",
+          "element": "Barium"
+        },
+        {
+          "text": "high field strength",
+          "element": "Zirconium"
         },
         {
           "text": "first series transition metal",
-          "element": "Chromium"
+          "element": "Vanadium"
         },
         {
-          "text": "rare earth & related",
-          "element": "Holmium"
+          "text": "semi-volatile",
+          "element": "Fluorine"
         }
       ],
-      "correct": "rare earth & related",
+      "correct": "first series transition metal",
       "type": "geochemical_class"
-    },
-    {
-      "question": "When was Holmium first discovered?",
-      "options": [
-        {
-          "text": "1998",
-          "element": "Flerovium"
-        },
-        {
-          "text": "1878",
-          "element": "Holmium"
-        },
-        {
-          "text": "1808",
-          "element": "Magnesium"
-        },
-        {
-          "text": "1957",
-          "element": "Nobelium"
-        }
-      ],
-      "correct": "1878",
-      "type": "discovery_year"
-    },
-    {
-      "question": "What is the approximate price of Holmium per kilogram?",
-      "options": [
-        {
-          "text": "$9.4/kg",
-          "element": "Chromium"
-        },
-        {
-          "text": "$521/kg",
-          "element": "Silver"
-        },
-        {
-          "text": "$2.32/kg",
-          "element": "Magnesium"
-        },
-        {
-          "text": "$57.1/kg",
-          "element": "Holmium"
-        }
-      ],
-      "correct": "$57.1/kg",
-      "type": "price_per_kg"
     }
   ]
 }

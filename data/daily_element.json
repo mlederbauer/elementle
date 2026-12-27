@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-26",
-  "element": "Tin",
-  "atomicNumber": 50,
-  "symbol": "Sn",
+  "date": "2026-12-27",
+  "element": "Barium",
+  "atomicNumber": 56,
+  "symbol": "Ba",
   "quiz": [
     {
-      "question": "Which countries are the top producers of Tin?",
+      "question": "What is the approximate price of Barium per kilogram?",
       "options": [
         {
-          "text": "1) China  2) Indonesia  3) Peru",
-          "element": "Tin"
+          "text": "$0.246/kg",
+          "element": "Barium"
         },
         {
-          "text": "1) China  2) Russia  3) Germany (likely)",
-          "element": "Germanium"
+          "text": "$103/kg",
+          "element": "Praseodymium"
         },
         {
-          "text": "1) Mexico  2) Peru  3) China",
-          "element": "Silver"
+          "text": "$35.7/kg",
+          "element": "Zirconium"
         },
         {
-          "text": "1) Chile  2) Japan  3) USA",
-          "element": "Iodine"
+          "text": "$0.931/kg",
+          "element": "Argon"
         }
       ],
-      "correct": "1) China  2) Indonesia  3) Peru",
-      "type": "top_3_producers"
-    },
-    {
-      "question": "What is the crustal abundance of Tin?",
-      "options": [
-        {
-          "text": "0.075 mg/kg",
-          "element": "Silver"
-        },
-        {
-          "text": "0.45 mg/kg",
-          "element": "Iodine"
-        },
-        {
-          "text": "1.5 mg/kg",
-          "element": "Germanium"
-        },
-        {
-          "text": "2.3 mg/kg",
-          "element": "Tin"
-        }
-      ],
-      "correct": "2.3 mg/kg",
-      "type": "abundance_crust"
-    },
-    {
-      "question": "What is the approximate price of Tin per kilogram?",
-      "options": [
-        {
-          "text": "$185,000,000/kg",
-          "element": "Curium"
-        },
-        {
-          "text": "$914/kg",
-          "element": "Germanium"
-        },
-        {
-          "text": "$60,000,000,000/kg",
-          "element": "Californium"
-        },
-        {
-          "text": "$18.7/kg",
-          "element": "Tin"
-        }
-      ],
-      "correct": "$18.7/kg",
+      "correct": "$0.246/kg",
       "type": "price_per_kg"
     },
     {
-      "question": "Who discovered Tin?",
+      "question": "What is the geochemical class of Barium?",
       "options": [
         {
-          "text": "G.T.Seaborg, S.G.Tompson, A.Ghiorso, K.Street Jr.",
-          "element": "Californium"
+          "text": "high field strength",
+          "element": "Zirconium"
         },
         {
-          "text": "Clemens Winkler",
-          "element": "Germanium"
+          "text": "rare earth & related",
+          "element": "Praseodymium"
         },
         {
-          "text": "Known to the ancients.",
-          "element": "Tin"
+          "text": "alkaline earth metal",
+          "element": "Barium"
         },
         {
-          "text": "G.T.Seaborg, R.A.James, A.Ghiorso",
-          "element": "Curium"
+          "text": "volatile",
+          "element": "Argon"
         }
       ],
-      "correct": "Known to the ancients.",
+      "correct": "alkaline earth metal",
+      "type": "geochemical_class"
+    },
+    {
+      "question": "Who discovered Barium?",
+      "options": [
+        {
+          "text": "Sir Humphrey Davy",
+          "element": "Barium"
+        },
+        {
+          "text": "Martin Klaproth",
+          "element": "Zirconium"
+        },
+        {
+          "text": "A. Ghiorso, et al",
+          "element": "Dubnium"
+        },
+        {
+          "text": "Sir William Ramsey, Baron Rayleigh",
+          "element": "Argon"
+        }
+      ],
+      "correct": "Sir Humphrey Davy",
       "type": "discoverers"
+    },
+    {
+      "question": "What is the crustal abundance of Barium?",
+      "options": [
+        {
+          "text": "3.5 mg/kg",
+          "element": "Argon"
+        },
+        {
+          "text": "425 mg/kg",
+          "element": "Barium"
+        },
+        {
+          "text": "165 mg/kg",
+          "element": "Zirconium"
+        },
+        {
+          "text": "9.2 mg/kg",
+          "element": "Praseodymium"
+        }
+      ],
+      "correct": "425 mg/kg",
+      "type": "abundance_crust"
     }
   ]
 }

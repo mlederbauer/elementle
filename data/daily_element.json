@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-27",
-  "element": "Barium",
-  "atomicNumber": 56,
-  "symbol": "Ba",
+  "date": "2026-12-28",
+  "element": "Fluorine",
+  "atomicNumber": 9,
+  "symbol": "F",
   "quiz": [
     {
-      "question": "What is the approximate price of Barium per kilogram?",
+      "question": "What is the crustal abundance of Fluorine?",
       "options": [
         {
-          "text": "$0.246/kg",
-          "element": "Barium"
+          "text": "9.6 mg/kg",
+          "element": "Thorium"
         },
         {
-          "text": "$103/kg",
-          "element": "Praseodymium"
+          "text": "585 mg/kg",
+          "element": "Fluorine"
         },
         {
-          "text": "$35.7/kg",
-          "element": "Zirconium"
+          "text": "0.25 mg/kg",
+          "element": "Indium"
         },
         {
-          "text": "$0.931/kg",
-          "element": "Argon"
+          "text": "1,400 mg/kg",
+          "element": "Hydrogen"
         }
       ],
-      "correct": "$0.246/kg",
+      "correct": "585 mg/kg",
+      "type": "abundance_crust"
+    },
+    {
+      "question": "When was Fluorine first discovered?",
+      "options": [
+        {
+          "text": "1766",
+          "element": "Hydrogen"
+        },
+        {
+          "text": "1828",
+          "element": "Thorium"
+        },
+        {
+          "text": "1886",
+          "element": "Fluorine"
+        },
+        {
+          "text": "1863",
+          "element": "Indium"
+        }
+      ],
+      "correct": "1886",
+      "type": "discovery_year"
+    },
+    {
+      "question": "What is the approximate price of Fluorine per kilogram?",
+      "options": [
+        {
+          "text": "$287/kg",
+          "element": "Thorium"
+        },
+        {
+          "text": "$1.84/kg",
+          "element": "Fluorine"
+        },
+        {
+          "text": "$1.39/kg",
+          "element": "Hydrogen"
+        },
+        {
+          "text": "$167/kg",
+          "element": "Indium"
+        }
+      ],
+      "correct": "$1.84/kg",
       "type": "price_per_kg"
     },
     {
-      "question": "What is the geochemical class of Barium?",
+      "question": "Who discovered Fluorine?",
       "options": [
         {
-          "text": "high field strength",
-          "element": "Zirconium"
+          "text": "Ferdinand Reich, T. Richter",
+          "element": "Indium"
         },
         {
-          "text": "rare earth & related",
-          "element": "Praseodymium"
+          "text": "Henry Cavendish",
+          "element": "Hydrogen"
         },
         {
-          "text": "alkaline earth metal",
-          "element": "Barium"
+          "text": "Henri Moissan",
+          "element": "Fluorine"
         },
         {
-          "text": "volatile",
-          "element": "Argon"
+          "text": "J\u00f6ns Berzelius",
+          "element": "Thorium"
         }
       ],
-      "correct": "alkaline earth metal",
-      "type": "geochemical_class"
-    },
-    {
-      "question": "Who discovered Barium?",
-      "options": [
-        {
-          "text": "Sir Humphrey Davy",
-          "element": "Barium"
-        },
-        {
-          "text": "Martin Klaproth",
-          "element": "Zirconium"
-        },
-        {
-          "text": "A. Ghiorso, et al",
-          "element": "Dubnium"
-        },
-        {
-          "text": "Sir William Ramsey, Baron Rayleigh",
-          "element": "Argon"
-        }
-      ],
-      "correct": "Sir Humphrey Davy",
+      "correct": "Henri Moissan",
       "type": "discoverers"
-    },
-    {
-      "question": "What is the crustal abundance of Barium?",
-      "options": [
-        {
-          "text": "3.5 mg/kg",
-          "element": "Argon"
-        },
-        {
-          "text": "425 mg/kg",
-          "element": "Barium"
-        },
-        {
-          "text": "165 mg/kg",
-          "element": "Zirconium"
-        },
-        {
-          "text": "9.2 mg/kg",
-          "element": "Praseodymium"
-        }
-      ],
-      "correct": "425 mg/kg",
-      "type": "abundance_crust"
     }
   ]
 }

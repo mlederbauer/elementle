@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-28",
-  "element": "Fluorine",
-  "atomicNumber": 9,
-  "symbol": "F",
+  "date": "2026-12-29",
+  "element": "Argon",
+  "atomicNumber": 18,
+  "symbol": "Ar",
   "quiz": [
     {
-      "question": "What is the crustal abundance of Fluorine?",
+      "question": "When was Argon first discovered?",
       "options": [
         {
-          "text": "9.6 mg/kg",
-          "element": "Thorium"
+          "text": "1894",
+          "element": "Argon"
         },
         {
-          "text": "585 mg/kg",
-          "element": "Fluorine"
-        },
-        {
-          "text": "0.25 mg/kg",
-          "element": "Indium"
-        },
-        {
-          "text": "1,400 mg/kg",
-          "element": "Hydrogen"
-        }
-      ],
-      "correct": "585 mg/kg",
-      "type": "abundance_crust"
-    },
-    {
-      "question": "When was Fluorine first discovered?",
-      "options": [
-        {
-          "text": "1766",
-          "element": "Hydrogen"
-        },
-        {
-          "text": "1828",
-          "element": "Thorium"
+          "text": "1818",
+          "element": "Selenium"
         },
         {
           "text": "1886",
-          "element": "Fluorine"
+          "element": "Germanium"
         },
         {
-          "text": "1863",
-          "element": "Indium"
+          "text": "1797",
+          "element": "Chromium"
         }
       ],
-      "correct": "1886",
+      "correct": "1894",
       "type": "discovery_year"
     },
     {
-      "question": "What is the approximate price of Fluorine per kilogram?",
+      "question": "What is the crustal abundance of Argon?",
       "options": [
         {
-          "text": "$287/kg",
-          "element": "Thorium"
+          "text": "0.05 mg/kg",
+          "element": "Selenium"
         },
         {
-          "text": "$1.84/kg",
-          "element": "Fluorine"
+          "text": "3.5 mg/kg",
+          "element": "Argon"
         },
         {
-          "text": "$1.39/kg",
-          "element": "Hydrogen"
+          "text": "102 mg/kg",
+          "element": "Chromium"
         },
         {
-          "text": "$167/kg",
-          "element": "Indium"
+          "text": "1.5 mg/kg",
+          "element": "Germanium"
         }
       ],
-      "correct": "$1.84/kg",
-      "type": "price_per_kg"
+      "correct": "3.5 mg/kg",
+      "type": "abundance_crust"
     },
     {
-      "question": "Who discovered Fluorine?",
+      "question": "What is the geochemical class of Argon?",
       "options": [
         {
-          "text": "Ferdinand Reich, T. Richter",
-          "element": "Indium"
+          "text": "first series transition metal",
+          "element": "Chromium"
         },
         {
-          "text": "Henry Cavendish",
-          "element": "Hydrogen"
+          "text": "volatile",
+          "element": "Argon"
         },
         {
-          "text": "Henri Moissan",
-          "element": "Fluorine"
+          "text": "rare earth & related",
+          "element": "Dysprosium"
         },
         {
-          "text": "J\u00f6ns Berzelius",
-          "element": "Thorium"
+          "text": "semi-volatile",
+          "element": "Selenium"
         }
       ],
-      "correct": "Henri Moissan",
-      "type": "discoverers"
+      "correct": "volatile",
+      "type": "geochemical_class"
+    },
+    {
+      "question": "What is the approximate price of Argon per kilogram?",
+      "options": [
+        {
+          "text": "$914/kg",
+          "element": "Germanium"
+        },
+        {
+          "text": "$9.4/kg",
+          "element": "Chromium"
+        },
+        {
+          "text": "$21.4/kg",
+          "element": "Selenium"
+        },
+        {
+          "text": "$0.931/kg",
+          "element": "Argon"
+        }
+      ],
+      "correct": "$0.931/kg",
+      "type": "price_per_kg"
     }
   ]
 }

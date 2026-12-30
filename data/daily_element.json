@@ -1,99 +1,99 @@
 {
-  "date": "2026-12-29",
-  "element": "Argon",
-  "atomicNumber": 18,
-  "symbol": "Ar",
+  "date": "2026-12-30",
+  "element": "Sodium",
+  "atomicNumber": 11,
+  "symbol": "Na",
   "quiz": [
     {
-      "question": "When was Argon first discovered?",
+      "question": "When was Sodium first discovered?",
       "options": [
-        {
-          "text": "1894",
-          "element": "Argon"
-        },
-        {
-          "text": "1818",
-          "element": "Selenium"
-        },
-        {
-          "text": "1886",
-          "element": "Germanium"
-        },
         {
           "text": "1797",
           "element": "Chromium"
+        },
+        {
+          "text": "2000",
+          "element": "Livermorium"
+        },
+        {
+          "text": "1844",
+          "element": "Ruthenium"
+        },
+        {
+          "text": "1807",
+          "element": "Sodium"
         }
       ],
-      "correct": "1894",
+      "correct": "1807",
       "type": "discovery_year"
     },
     {
-      "question": "What is the crustal abundance of Argon?",
+      "question": "Who discovered Sodium?",
       "options": [
         {
-          "text": "0.05 mg/kg",
-          "element": "Selenium"
-        },
-        {
-          "text": "3.5 mg/kg",
-          "element": "Argon"
-        },
-        {
-          "text": "102 mg/kg",
+          "text": "Louis Vauquelin",
           "element": "Chromium"
         },
         {
-          "text": "1.5 mg/kg",
-          "element": "Germanium"
+          "text": "Lawrence Livermore National Laboratory",
+          "element": "Livermorium"
+        },
+        {
+          "text": "Sir Humphrey Davy",
+          "element": "Sodium"
+        },
+        {
+          "text": "Karl Klaus",
+          "element": "Ruthenium"
         }
       ],
-      "correct": "3.5 mg/kg",
-      "type": "abundance_crust"
+      "correct": "Sir Humphrey Davy",
+      "type": "discoverers"
     },
     {
-      "question": "What is the geochemical class of Argon?",
+      "question": "What is the geochemical class of Sodium?",
       "options": [
+        {
+          "text": "noble metal",
+          "element": "Ruthenium"
+        },
+        {
+          "text": "rare earth & related",
+          "element": "Gadolinium"
+        },
         {
           "text": "first series transition metal",
           "element": "Chromium"
         },
         {
-          "text": "volatile",
-          "element": "Argon"
-        },
-        {
-          "text": "rare earth & related",
-          "element": "Dysprosium"
-        },
-        {
-          "text": "semi-volatile",
-          "element": "Selenium"
+          "text": "major",
+          "element": "Sodium"
         }
       ],
-      "correct": "volatile",
+      "correct": "major",
       "type": "geochemical_class"
     },
     {
-      "question": "What is the approximate price of Argon per kilogram?",
+      "question": "What is the approximate price of Sodium per kilogram?",
       "options": [
         {
-          "text": "$914/kg",
-          "element": "Germanium"
+          "text": "$6/kg",
+          "element": "Copper"
+        },
+        {
+          "text": "$10,400/kg",
+          "element": "Ruthenium"
         },
         {
           "text": "$9.4/kg",
           "element": "Chromium"
         },
         {
-          "text": "$21.4/kg",
-          "element": "Selenium"
-        },
-        {
-          "text": "$0.931/kg",
-          "element": "Argon"
+          "text": "$2.57/kg",
+          "element": "Sodium"
         }
       ],
-      "correct": "$0.931/kg",
+      "correct": "$2.57/kg",
       "type": "price_per_kg"
     }
   ]

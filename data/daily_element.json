@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-30",
-  "element": "Sodium",
-  "atomicNumber": 11,
-  "symbol": "Na",
+  "date": "2026-12-31",
+  "element": "Thorium",
+  "atomicNumber": 90,
+  "symbol": "Th",
   "quiz": [
     {
-      "question": "When was Sodium first discovered?",
+      "question": "Who discovered Thorium?",
       "options": [
         {
-          "text": "1797",
-          "element": "Chromium"
+          "text": "J\u00f6ns Berzelius",
+          "element": "Thorium"
         },
         {
-          "text": "2000",
-          "element": "Livermorium"
+          "text": "Soviet Nuclear Research/ U. of Cal at Berkeley",
+          "element": "Seaborgium"
         },
         {
-          "text": "1844",
-          "element": "Ruthenium"
+          "text": "W. von Hisinger, J. Berzelius, M. Klaproth",
+          "element": "Cerium"
         },
         {
-          "text": "1807",
-          "element": "Sodium"
+          "text": "William Gregor",
+          "element": "Titanium"
         }
       ],
-      "correct": "1807",
-      "type": "discovery_year"
-    },
-    {
-      "question": "Who discovered Sodium?",
-      "options": [
-        {
-          "text": "Louis Vauquelin",
-          "element": "Chromium"
-        },
-        {
-          "text": "Lawrence Livermore National Laboratory",
-          "element": "Livermorium"
-        },
-        {
-          "text": "Sir Humphrey Davy",
-          "element": "Sodium"
-        },
-        {
-          "text": "Karl Klaus",
-          "element": "Ruthenium"
-        }
-      ],
-      "correct": "Sir Humphrey Davy",
+      "correct": "J\u00f6ns Berzelius",
       "type": "discoverers"
     },
     {
-      "question": "What is the geochemical class of Sodium?",
+      "question": "What is the approximate price of Thorium per kilogram?",
       "options": [
         {
-          "text": "noble metal",
-          "element": "Ruthenium"
+          "text": "$26.4/kg",
+          "element": "Erbium"
         },
         {
-          "text": "rare earth & related",
-          "element": "Gadolinium"
+          "text": "$11.1/kg",
+          "element": "Titanium"
         },
         {
-          "text": "first series transition metal",
-          "element": "Chromium"
+          "text": "$287/kg",
+          "element": "Thorium"
         },
         {
-          "text": "major",
-          "element": "Sodium"
+          "text": "$4.57/kg",
+          "element": "Cerium"
         }
       ],
-      "correct": "major",
-      "type": "geochemical_class"
+      "correct": "$287/kg",
+      "type": "price_per_kg"
     },
     {
-      "question": "What is the approximate price of Sodium per kilogram?",
+      "question": "What is the crustal abundance of Thorium?",
       "options": [
         {
-          "text": "$6/kg",
-          "element": "Copper"
+          "text": "9.6 mg/kg",
+          "element": "Thorium"
         },
         {
-          "text": "$10,400/kg",
-          "element": "Ruthenium"
+          "text": "66.5 mg/kg",
+          "element": "Cerium"
         },
         {
-          "text": "$9.4/kg",
-          "element": "Chromium"
+          "text": "5,650 mg/kg",
+          "element": "Titanium"
         },
         {
-          "text": "$2.57/kg",
-          "element": "Sodium"
+          "text": "3.5 mg/kg",
+          "element": "Erbium"
         }
       ],
-      "correct": "$2.57/kg",
-      "type": "price_per_kg"
+      "correct": "9.6 mg/kg",
+      "type": "abundance_crust"
+    },
+    {
+      "question": "When was Thorium first discovered?",
+      "options": [
+        {
+          "text": "1828",
+          "element": "Thorium"
+        },
+        {
+          "text": "1791",
+          "element": "Titanium"
+        },
+        {
+          "text": "1803",
+          "element": "Cerium"
+        },
+        {
+          "text": "1974",
+          "element": "Seaborgium"
+        }
+      ],
+      "correct": "1828",
+      "type": "discovery_year"
     }
   ]
 }

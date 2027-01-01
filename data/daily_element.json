@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-31",
-  "element": "Thorium",
-  "atomicNumber": 90,
-  "symbol": "Th",
+  "date": "2027-01-01",
+  "element": "Scandium",
+  "atomicNumber": 21,
+  "symbol": "Sc",
   "quiz": [
     {
-      "question": "Who discovered Thorium?",
+      "question": "Which countries are the top producers of Scandium?",
       "options": [
         {
-          "text": "J\u00f6ns Berzelius",
-          "element": "Thorium"
+          "text": "1) South Africa  2) Russia  3) Zimbabwe",
+          "element": "Platinum"
         },
         {
-          "text": "Soviet Nuclear Research/ U. of Cal at Berkeley",
-          "element": "Seaborgium"
+          "text": "1) China  2) Russia  3) Malaysia",
+          "element": "Scandium"
         },
         {
-          "text": "W. von Hisinger, J. Berzelius, M. Klaproth",
-          "element": "Cerium"
+          "text": "1) China  2) Mexico  3) Japan",
+          "element": "Bismuth"
         },
         {
-          "text": "William Gregor",
-          "element": "Titanium"
+          "text": "1) USA  2) China  3) Mozambique",
+          "element": "Beryllium"
         }
       ],
-      "correct": "J\u00f6ns Berzelius",
-      "type": "discoverers"
+      "correct": "1) China  2) Russia  3) Malaysia",
+      "type": "top_3_producers"
     },
     {
-      "question": "What is the approximate price of Thorium per kilogram?",
+      "question": "What is the geochemical class of Scandium?",
       "options": [
         {
-          "text": "$26.4/kg",
-          "element": "Erbium"
+          "text": "first series transition metal",
+          "element": "Scandium"
         },
         {
-          "text": "$11.1/kg",
-          "element": "Titanium"
+          "text": "noble metal",
+          "element": "Platinum"
         },
         {
-          "text": "$287/kg",
-          "element": "Thorium"
+          "text": "U/Th decay series",
+          "element": "Protactinium"
         },
         {
-          "text": "$4.57/kg",
-          "element": "Cerium"
+          "text": "alkaline earth metal",
+          "element": "Beryllium"
         }
       ],
-      "correct": "$287/kg",
-      "type": "price_per_kg"
+      "correct": "first series transition metal",
+      "type": "geochemical_class"
     },
     {
-      "question": "What is the crustal abundance of Thorium?",
+      "question": "What is the crustal abundance of Scandium?",
       "options": [
         {
-          "text": "9.6 mg/kg",
-          "element": "Thorium"
+          "text": "0.0085 mg/kg",
+          "element": "Bismuth"
         },
         {
-          "text": "66.5 mg/kg",
-          "element": "Cerium"
+          "text": "22 mg/kg",
+          "element": "Scandium"
         },
         {
-          "text": "5,650 mg/kg",
-          "element": "Titanium"
+          "text": "0.0000014 mg/kg",
+          "element": "Protactinium"
         },
         {
-          "text": "3.5 mg/kg",
-          "element": "Erbium"
+          "text": "2.8 mg/kg",
+          "element": "Beryllium"
         }
       ],
-      "correct": "9.6 mg/kg",
+      "correct": "22 mg/kg",
       "type": "abundance_crust"
     },
     {
-      "question": "When was Thorium first discovered?",
+      "question": "What is the approximate price of Scandium per kilogram?",
       "options": [
         {
-          "text": "1828",
-          "element": "Thorium"
+          "text": "$6.36/kg",
+          "element": "Bismuth"
         },
         {
-          "text": "1791",
-          "element": "Titanium"
+          "text": "$857/kg",
+          "element": "Beryllium"
         },
         {
-          "text": "1803",
-          "element": "Cerium"
+          "text": "$3,460/kg",
+          "element": "Scandium"
         },
         {
-          "text": "1974",
-          "element": "Seaborgium"
+          "text": "$660,000/kg",
+          "element": "Neptunium"
         }
       ],
-      "correct": "1828",
-      "type": "discovery_year"
+      "correct": "$3,460/kg",
+      "type": "price_per_kg"
     }
   ]
 }

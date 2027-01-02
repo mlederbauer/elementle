@@ -1,100 +1,100 @@
 {
-  "date": "2027-01-01",
-  "element": "Scandium",
-  "atomicNumber": 21,
-  "symbol": "Sc",
+  "date": "2027-01-02",
+  "element": "Lithium",
+  "atomicNumber": 3,
+  "symbol": "Li",
   "quiz": [
     {
-      "question": "Which countries are the top producers of Scandium?",
+      "question": "What is the crustal abundance of Lithium?",
       "options": [
         {
-          "text": "1) South Africa  2) Russia  3) Zimbabwe",
-          "element": "Platinum"
-        },
-        {
-          "text": "1) China  2) Russia  3) Malaysia",
-          "element": "Scandium"
-        },
-        {
-          "text": "1) China  2) Mexico  3) Japan",
-          "element": "Bismuth"
-        },
-        {
-          "text": "1) USA  2) China  3) Mozambique",
-          "element": "Beryllium"
-        }
-      ],
-      "correct": "1) China  2) Russia  3) Malaysia",
-      "type": "top_3_producers"
-    },
-    {
-      "question": "What is the geochemical class of Scandium?",
-      "options": [
-        {
-          "text": "first series transition metal",
-          "element": "Scandium"
-        },
-        {
-          "text": "noble metal",
-          "element": "Platinum"
-        },
-        {
-          "text": "U/Th decay series",
-          "element": "Protactinium"
-        },
-        {
-          "text": "alkaline earth metal",
-          "element": "Beryllium"
-        }
-      ],
-      "correct": "first series transition metal",
-      "type": "geochemical_class"
-    },
-    {
-      "question": "What is the crustal abundance of Scandium?",
-      "options": [
-        {
-          "text": "0.0085 mg/kg",
-          "element": "Bismuth"
-        },
-        {
-          "text": "22 mg/kg",
-          "element": "Scandium"
-        },
-        {
-          "text": "0.0000014 mg/kg",
-          "element": "Protactinium"
+          "text": "165 mg/kg",
+          "element": "Zirconium"
         },
         {
           "text": "2.8 mg/kg",
           "element": "Beryllium"
+        },
+        {
+          "text": "20 mg/kg",
+          "element": "Lithium"
+        },
+        {
+          "text": "461,000 mg/kg",
+          "element": "Oxygen"
         }
       ],
-      "correct": "22 mg/kg",
+      "correct": "20 mg/kg",
       "type": "abundance_crust"
     },
     {
-      "question": "What is the approximate price of Scandium per kilogram?",
+      "question": "Which countries are the top producers of Lithium?",
       "options": [
         {
-          "text": "$6.36/kg",
-          "element": "Bismuth"
-        },
-        {
-          "text": "$857/kg",
+          "text": "1) USA  2) China  3) Mozambique",
           "element": "Beryllium"
         },
         {
-          "text": "$3,460/kg",
-          "element": "Scandium"
+          "text": "1) Canada  2) Russia  3) Belarus",
+          "element": "Potassium"
         },
         {
-          "text": "$660,000/kg",
-          "element": "Neptunium"
+          "text": "1) Australia  2) Chile  3) China",
+          "element": "Lithium"
+        },
+        {
+          "text": "1) Australia  2) South Africa  3) China",
+          "element": "Zirconium"
         }
       ],
-      "correct": "$3,460/kg",
-      "type": "price_per_kg"
+      "correct": "1) Australia  2) Chile  3) China",
+      "type": "top_3_producers"
+    },
+    {
+      "question": "What is the geochemical class of Lithium?",
+      "options": [
+        {
+          "text": "high field strength",
+          "element": "Zirconium"
+        },
+        {
+          "text": "major",
+          "element": "Oxygen"
+        },
+        {
+          "text": "alkaline earth metal",
+          "element": "Beryllium"
+        },
+        {
+          "text": "alkali metal",
+          "element": "Lithium"
+        }
+      ],
+      "correct": "alkali metal",
+      "type": "geochemical_class"
+    },
+    {
+      "question": "Who discovered Lithium?",
+      "options": [
+        {
+          "text": "Johann Arfwedson",
+          "element": "Lithium"
+        },
+        {
+          "text": "G.T.Seaborg, R.A.James, L.O.Morgan, A.Ghiorso",
+          "element": "Americium"
+        },
+        {
+          "text": "Fredrich W\u00f6hler, A.A.Bussy",
+          "element": "Beryllium"
+        },
+        {
+          "text": "Martin Klaproth",
+          "element": "Zirconium"
+        }
+      ],
+      "correct": "Johann Arfwedson",
+      "type": "discoverers"
     }
   ]
 }
